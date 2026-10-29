@@ -2,10 +2,10 @@
 -- The first player in Players:GetPlayers() should be the LocalPlayer.
 
 local Players = game.Players
-local Assumed_lp: string = Players:GetPlayers()[1].Name
-local Real_lp = Players.LocalPlayer.Name
+local Player1: string = Players:GetPlayers()[1].Name
+local Player2: string = Players.LocalPlayer.Name
 
-if Assumed_lp ~= Real_lp then
+if Player1 ~= Player2 then
     error("dtc")
 else
     print("hooray")

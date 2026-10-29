@@ -6,4 +6,4 @@ a block comment
 ]]
 
 local l = debug.info(1, "l")
-print(l == 5) -- true
+print(l == 8) -- true
