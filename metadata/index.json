@@ -371,6 +371,153 @@
       "difficulty": "easy",
       "tags": ["detection", "runtime", "roblox", "players"],
       "description": "Checks GetPlayerByUserId(1) returns nil since Roblox (user 1) is never in the experience."
+    },
+    {
+      "file": "src/detections/check-metatable-lock.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "metatable", "protection"],
+      "description": "Verifies __metatable protection and raw operation behavior."
+    },
+    {
+      "file": "src/detections/check-len-metamethod.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "metatable", "length"],
+      "description": "Verifies Luau __len dispatch and rawlen behavior."
+    },
+    {
+      "file": "src/detections/check-next-metamethod.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "metatable", "iteration"],
+      "description": "Verifies next does not expose __index-synthesized keys."
+    },
+    {
+      "file": "src/detections/check-table-clone.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "aliasing"],
+      "description": "Verifies table.clone shallow-copy semantics and nested aliasing."
+    },
+    {
+      "file": "src/detections/check-table-pack-unpack.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "varargs"],
+      "description": "Verifies packed table n metadata and nil-hole round trips."
+    },
+    {
+      "file": "src/detections/check-vector-library.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "vector", "arithmetic"],
+      "description": "Verifies Luau vector arithmetic, magnitude, dot, and cross results."
+    },
+    {
+      "file": "src/detections/check-buffer-semantics.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "buffer", "binary"],
+      "description": "Verifies binary buffer integer, floating-point, and byte-order round trips."
+    },
+    {
+      "file": "src/detections/check-bit32-semantics.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "bit32"],
+      "description": "Verifies bit32 masking, complement, rotation, and byte swapping."
+    },
+    {
+      "file": "src/detections/check-utf8-semantics.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "unicode"],
+      "description": "Verifies astral UTF-8 encoding and character count behavior."
+    },
+    {
+      "file": "src/detections/check-string-pattern-semantics.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "patterns"],
+      "description": "Verifies Lua-pattern captures, balancing, and substitution behavior."
+    },
+    {
+      "file": "src/detections/check-math-semantics.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "numbers"],
+      "description": "Verifies Luau math clamp and sign edge behavior."
+    },
+    {
+      "file": "src/detections/check-select-semantics.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "varargs", "select"],
+      "description": "Verifies select count, positive, and negative index behavior."
+    },
+    {
+      "file": "src/detections/check-pcall-varargs.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "pcall", "varargs"],
+      "description": "Verifies pcall preserves nil-containing varargs and failure shape."
+    },
+    {
+      "file": "src/detections/check-debug-info.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "debug", "stack"],
+      "description": "Verifies debug.info frame metadata return types."
+    },
+    {
+      "file": "src/detections/check-loadstring.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "loadstring"],
+      "description": "Verifies loadstring compiles valid code and rejects invalid syntax."
+    },
+    {
+      "file": "src/detections/check-coroutine-close.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine"],
+      "description": "Verifies coroutine.close closes suspended coroutines and preserves status."
+    },
+    {
+      "file": "src/detections/check-vector3-semantics.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "roblox", "vector3"],
+      "description": "Verifies Roblox Vector3 typeof, magnitude, and unit behavior."
+    },
+    {
+      "file": "src/detections/check-cframe-semantics.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "roblox", "cframe", "rotation"],
+      "description": "Verifies CFrame position, composition, and inverse behavior."
+    },
+    {
+      "file": "src/detections/check-color3-semantics.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "roblox", "color3"],
+      "description": "Verifies Roblox Color3 channels and hexadecimal conversion."
+    },
+    {
+      "file": "src/detections/check-enum-semantics.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "roblox", "enum"],
+      "description": "Verifies Roblox Enum item identity and enum-item enumeration."
+    },
+    {
+      "file": "src/detections/check-rbxscript-identity.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "roblox", "signals", "instances"],
+      "description": "Verifies BindableEvent arguments, connection, dispatch, and disconnection."
     }
   ]
 }

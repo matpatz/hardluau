@@ -15,20 +15,20 @@ REPO = Path(__file__).resolve().parent.parent
 SCRIPTS = REPO / "src"
 
 
-def check_parse(tool: str, path: Path) -> bool:
+def check_parse(tool_name: str, tool_path: str, path: Path) -> bool:
     """Return True if `tool` parses `path` without error."""
-    if tool == "lua":
+    if tool_name == "lua":
         # `lua -p` is a syntax-only check that prints nothing on success.
-        proc = subprocess.run([tool, "-p", str(path)],
+        proc = subprocess.run([tool_path, "-p", str(path)],
                               capture_output=True, text=True)
-    elif tool in ("luau-analyze", "luau"):
-        proc = subprocess.run([tool, str(path)],
+    elif tool_name in ("luau-analyze", "luau"):
+        proc = subprocess.run([tool_path, str(path)],
                               capture_output=True, text=True)
-    elif tool == "stylua":
-        proc = subprocess.run([tool, "--check", str(path)],
+    elif tool_name == "stylua":
+        proc = subprocess.run([tool_path, "--check", str(path)],
                               capture_output=True, text=True)
     else:
-        raise ValueError(f"unknown tool {tool!r}")
+        raise ValueError(f"unknown tool {tool_name!r}")
     return proc.returncode == 0
 
 
@@ -43,6 +43,8 @@ def main(argv=None) -> int:
 
     tool_path = args.luau or (args.tool if args.tool else None)
     tool_name = args.tool
+    if args.luau and not tool_name:
+        tool_name = "luau-analyze"
     if not tool_path:
         for candidate in ("luau-analyze", "luau", "stylua", "lua"):
             found = shutil.which(candidate)
@@ -58,7 +60,7 @@ def main(argv=None) -> int:
     checked = 0
     for path in sorted(SCRIPTS.rglob("*.luau")):
         checked += 1
-        if not check_parse(tool_path, path):
+        if not check_parse(tool_name, tool_path, path):
             failures.append(str(path.relative_to(REPO)))
 
     if failures:
