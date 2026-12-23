@@ -485,6 +485,76 @@
       "description": "Verifies coroutine.close closes suspended coroutines and preserves status."
     },
     {
+      "file": "src/detections/check-table-move.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "table.move"],
+      "description": "Verifies table.move copying and destination wrap-around detection."
+    },
+    {
+      "file": "src/detections/check-table-insert.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "table.insert"],
+      "description": "Verifies table.insert positional insertion and arity error messages."
+    },
+    {
+      "file": "src/detections/check-table-freeze.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "freeze"],
+      "description": "Verifies table.freeze return identity and double-freeze rejection."
+    },
+    {
+      "file": "src/detections/check-table-unpack-limit.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "table.unpack"],
+      "description": "Verifies table.unpack succeeds near and fails past the result limit."
+    },
+    {
+      "file": "src/detections/check-string-rep-limit.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "string.rep"],
+      "description": "Verifies string.rep size-limit errors and empty-string behavior."
+    },
+    {
+      "file": "src/detections/check-string-char-limit.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "string.char"],
+      "description": "Verifies string.char codepoint boundary and invalid-value errors."
+    },
+    {
+      "file": "src/detections/check-string-packsize.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "string.packsize"],
+      "description": "Verifies string.packsize format validation error messages."
+    },
+    {
+      "file": "src/detections/check-string-pack-unpack.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "string.pack"],
+      "description": "Verifies string.pack overflow errors and unpack round trips."
+    },
+    {
+      "file": "src/detections/check-bit32-coercion.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "bit32", "coercion"],
+      "description": "Verifies bit32 coercion of NaN and non-integer arguments."
+    },
+    {
+      "file": "src/detections/check-bit32-extract.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "bit32", "extract"],
+      "description": "Verifies bit32.extract field and width validation errors."
+    },
+    {
       "file": "src/detections/check-vector3-semantics.luau",
       "category": "detections",
       "difficulty": "easy",
@@ -518,6 +588,363 @@
       "difficulty": "medium",
       "tags": ["detection", "roblox", "signals", "instances"],
       "description": "Verifies BindableEvent arguments, connection, dispatch, and disconnection."
+    },
+    {
+      "file": "src/decompiler/opaque-predicate-guards.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "metamethods", "guards", "float"],
+      "description": "Branch guards computed through __lt metamethods and float noise so decompilers cannot constant-fold them."
+    },
+    {
+      "file": "src/decompiler/vararg-aliasing.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "varargs", "table.pack", "nil-holes"],
+      "description": "Varargs round-tripped through table.pack/unpack with nil holes and double forwarding."
+    },
+    {
+      "file": "src/decompiler/coroutine-state-machine.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "coroutine", "yield", "resume"],
+      "description": "Generator-style coroutine with interleaved yield/resume points forming a state-machine CFG."
+    },
+    {
+      "file": "src/decompiler/while-local-ladder.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "while", "continue", "control-flow"],
+      "description": "Loop with a per-trip condition binding and continue, defeating slot-merging assumptions."
+    },
+    {
+      "file": "src/decompiler/string-key-dispatch.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "strings", "dispatch", "metamethods"],
+      "description": "Function dispatch through runtime-built string keys resolved via __index metamethod."
+    },
+    {
+      "file": "src/decompiler/varadic-forwarding.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "varargs", "select", "pcall"],
+      "description": "Varargs forwarded through select and pcall, then re-packed with dynamic count."
+    },
+    {
+      "file": "src/decompiler/closure-upvalue-chain.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "closures", "upvalues", "aliasing"],
+      "description": "Chain of closures capturing the same upvalue with reassignment after capture."
+    },
+    {
+      "file": "src/decompiler/repeat-until-guard.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "repeat", "until", "metamethods"],
+      "description": "Repeat-until loop with exit condition through __index metamethod."
+    },
+    {
+      "file": "src/decompiler/pcall-error-shape.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "pcall", "error", "shapes"],
+      "description": "pcall with error values of different shapes (string, table, nil)."
+    },
+    {
+      "file": "src/decompiler/table-concat-boundary.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "table.concat", "boundaries", "types"],
+      "description": "table.concat with mixed types and boundary conditions."
+    },
+    {
+      "file": "src/decompiler/metamethod-arithmetic.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "metamethods", "arithmetic", "operators"],
+      "description": "Arithmetic through __add/__sub/__mul metamethods on tables."
+    },
+    {
+      "file": "src/decompiler/string-metatable-index.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "strings", "metatable", "indexing"],
+      "description": "String subclass with __index/__newindex metamethods for indexing."
+    },
+    {
+      "file": "src/decompiler/generic-for-in-nil.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "for-in", "iterators", "nil"],
+      "description": "Generic for-loops over iterators returning nil mid-iteration."
+    },
+    {
+      "file": "src/decompiler/multiple-assignment-swap.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "assignment", "swap", "truncation"],
+      "description": "Multiple assignment with function calls, swap idiom, and truncation."
+    },
+    {
+      "file": "src/decompiler/string-format-escapes.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "strings", "escapes", "format"],
+      "description": "String escapes and format specifiers producing identical runtime strings."
+    },
+    {
+      "file": "src/decompiler/bit-operations.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "bit32", "integer", "shifts"],
+      "description": "Bitwise operations via bit32 including shifts crossing 32-bit boundary."
+    },
+    {
+      "file": "src/decompiler/nested-table-keys.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "tables", "keys", "nested"],
+      "description": "Tables with mixed key types and nested tables used as keys."
+    },
+    {
+      "file": "src/decompiler/function-returns-multiple.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "functions", "returns", "varargs"],
+      "description": "Functions returning variable numbers of values including zero and many."
+    },
+    {
+      "file": "src/decompiler/coroutine-error-propagation.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "coroutine", "error", "resume"],
+      "description": "Errors raised inside coroutines and propagated through resume."
+    },
+    {
+      "file": "src/decompiler/string-pattern-captures.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "patterns", "captures", "gsub"],
+      "description": "Lua patterns with multiple captures and gsub with function replacements."
+    },
+    {
+      "file": "src/decompiler/numeric-edge-cases.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "numbers", "infinity", "nan"],
+      "description": "Numeric edge cases: infinity, NaN, negative zero, and integer overflow."
+    },
+    {
+      "file": "src/decompiler/table-remove-insert-order.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "table", "remove", "insert"],
+      "description": "table.remove and table.insert at various positions including middle."
+    },
+    {
+      "file": "src/decompiler/setmetatable-inheritance.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "metatable", "inheritance", "chain"],
+      "description": "Metatable inheritance chains where __index points to another __index."
+    },
+    {
+      "file": "src/decompiler/string-byte-operations.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "strings", "bytes", "boundaries"],
+      "description": "String operations at byte boundaries: sub, len, byte, char."
+    },
+    {
+      "file": "src/decompiler/recursive-fibonacci.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "recursion", "fibonacci", "mutual"],
+      "description": "Recursive function with multiple base cases and mutual recursion."
+    },
+    {
+      "file": "src/decompiler/weak-table-gc.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "weak-tables", "gc", "modes"],
+      "description": "Weak tables with __mode 'v' and 'k' and garbage collection behavior."
+    },
+    {
+      "file": "src/decompiler/error-handler-xpcall.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "xpcall", "handlers", "errors"],
+      "description": "xpcall with traceback handlers and error objects of different types."
+    },
+    {
+      "file": "src/decompiler/string-gsub-replacement.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "gsub", "replacement", "patterns"],
+      "description": "string.gsub with function replacements, multiple patterns, and count limits."
+    },
+    {
+      "file": "src/decompiler/table-sort-comparator.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "sort", "comparator", "unstable"],
+      "description": "table.sort with custom comparators and edge cases."
+    },
+    {
+      "file": "src/decompiler/math-library-edge-cases.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "math", "floor", "ceil", "fmod"],
+      "description": "Math library functions with edge cases at boundaries."
+    },
+    {
+      "file": "src/decompiler/coroutine-status-transitions.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "coroutine", "status", "transitions"],
+      "description": "Coroutine status transitions: suspended, running, dead."
+    },
+    {
+      "file": "src/decompiler/table-unpack-boundaries.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "table.unpack", "boundaries", "indices"],
+      "description": "table.unpack with various start/end indices including out-of-bounds."
+    },
+    {
+      "file": "src/decompiler/string-reverse-palindrome.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "strings", "reverse", "palindrome"],
+      "description": "String reversal and palindrome detection with edge cases."
+    },
+    {
+      "file": "src/decompiler/table-clone-deep-shallow.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "tables", "clone", "deep", "shallow"],
+      "description": "Deep vs shallow table cloning with reference copying behavior."
+    },
+    {
+      "file": "src/decompiler/string-split-join.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "strings", "split", "join"],
+      "description": "String splitting and joining with various separators and edge cases."
+    },
+    {
+      "file": "src/decompiler/checksum-accumulator.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "upvalues", "checksum", "dispatch"],
+      "description": "Upvalue counter mutated through type-dispatched helper function."
+    },
+    {
+      "file": "src/decompiler/manual-loop-guard.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "loops", "guards", "break"],
+      "description": "Repeat loop with manual counter and explicit break, plus until false exit."
+    },
+    {
+      "file": "src/decompiler/local-function-shadow.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "locals", "shadowing", "types"],
+      "description": "Local binding reassigned from number to function then called."
+    },
+    {
+      "file": "src/decompiler/loop-variable-capture.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "closures", "loops", "capture"],
+      "description": "Closures created inside loop each capture the loop variable."
+    },
+    {
+      "file": "src/decompiler/constant-truthiness.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "truthiness", "constants", "folding"],
+      "description": "Constructs that are always truthy or falsy: repeat until {}, if {}, ({})[1]."
+    },
+    {
+      "file": "src/decompiler/partial-self-assignment.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "assignment", "truncation", "no-op"],
+      "description": "Partial multiple assignment and self-assignment with truncation."
+    },
+    {
+      "file": "src/decompiler/nested-manual-counters.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "loops", "counters", "nested"],
+      "description": "Nested loops each with their own manual counter and break guard."
+    },
+    {
+      "file": "src/decompiler/dead-closure-block.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "closures", "dead-code", "scoping"],
+      "description": "Do-end block containing a local and a closure that is never called."
+    },
+    {
+      "file": "src/decompiler/const-binding-immutability.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "const", "immutability", "bindings"],
+      "description": "const bindings prevent reassignment but allow mutation of the value."
+    },
+    {
+      "file": "src/decompiler/if-expression-truthiness.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "if-expression", "truthiness", "ternary"],
+      "description": "if-then-else expressions with falsy values in the then-branch."
+    },
+    {
+      "file": "src/decompiler/continue-statement-context.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "continue", "context-sensitive", "loops"],
+      "description": "continue as a context-sensitive keyword in loops."
+    },
+    {
+      "file": "src/decompiler/table-freeze-immutability.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "table.freeze", "immutability", "readonly"],
+      "description": "table.freeze makes tables read-only with error-on-mutation."
+    },
+    {
+      "file": "src/decompiler/floor-division-operator.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "floor-division", "operator", "integers"],
+      "description": "Floor division operator // and its compound assignment //= ."
+    },
+    {
+      "file": "src/decompiler/coroutine-close-cancellation.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "coroutine.close", "cancellation", "dead"],
+      "description": "coroutine.close cancels a suspended coroutine and transitions to dead."
+    },
+    {
+      "file": "src/decompiler/typed-variadic-annotation.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "variadic", "type-annotation", "select"],
+      "description": "Typed variadic parameters (...: T) with type annotations."
+    },
+    {
+      "file": "src/decompiler/attribute-function-metadata.luau",
+      "category": "decompiler",
+      "difficulty": "hard",
+      "tags": ["decompiler", "attributes", "native", "deprecated"],
+      "description": "Function attributes (@native, @deprecated) and their metadata."
     }
   ]
 }

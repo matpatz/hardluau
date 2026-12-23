@@ -15,6 +15,7 @@ Every file in the suite is valid Luau that a conforming tool must accept.
 | `src/formatting-extremes/` | Whitespace and layout stress |
 | `src/roblox/` | Roblox-exclusive scripts (engine/executor APIs) |
 | `src/detections/` | Environment-detection scripts (Roblox vs Lune vs standalone) |
+| `src/decompiler/` | Bytecode patterns that defeat decompilers |
 | `generators/` | Scripts that procedurally generate more cases |
 | `metadata/` | Machine-readable index (`index.json`) |
 | `tests/` | Sanity harness for validating the suite |

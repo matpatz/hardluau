@@ -19,7 +19,8 @@
         "category": {
           "type": "string",
           "enum": ["syntax", "luau-specific", "semantic-traps",
-                   "formatting-extremes", "roblox", "detections"]
+                   "formatting-extremes", "roblox", "detections",
+                   "decompiler"]
         },
         "difficulty": {
           "type": "string",
