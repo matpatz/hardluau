@@ -15,6 +15,7 @@ Thanks for helping grow the suite!
 4. Run the validator:
    ```sh
    python tests/validate_syntax.py
+   python tests/validate_metadata.py
    ```
 ## Style
 

@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const CATEGORY_ORDER = ["syntax", "luau-specific", "semantic-traps", "formatting-extremes", "roblox", "detections"];
+  const CATEGORY_ORDER = ["syntax", "luau-specific", "semantic-traps", "formatting-extremes", "roblox", "detections", "decompiler"];
   const CATEGORY_LABEL = {
     "syntax": "syntax",
     "luau-specific": "luau-specific",
@@ -9,6 +9,7 @@
     "formatting-extremes": "formatting-extremes",
     "roblox": "roblox",
     "detections": "detections",
+    "decompiler": "decompiler",
   };
   const DIFFICULTY_ORDER = ["trivial", "easy", "medium", "hard", "pathological"];
   const DIFF_VAR = {

@@ -25,6 +25,7 @@ jobs:
       - name: Validate metadata
         run: |
           python -c "import json; json.load(open('metadata/index.json')); json.load(open('metadata/schema.json'))"
+          python tests/validate_metadata.py
 
       - name: Validate suite syntax
         run: python tests/validate_syntax.py --luau luau-analyze

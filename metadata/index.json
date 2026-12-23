@@ -177,6 +177,13 @@
       "description": "Chains of shadowed locals across blocks, params, and loop vars."
     },
     {
+      "file": "src/syntax/comments/block-comments.luau",
+      "category": "syntax",
+      "difficulty": "easy",
+      "tags": ["comments", "blocks", "inline"],
+      "description": "A block comment holding arbitrary text, then code with an inline comment."
+    },
+    {
       "file": "src/luau-specific/type-annotations/generic-functions.luau",
       "category": "luau-specific",
       "difficulty": "medium",
@@ -336,6 +343,34 @@
       "difficulty": "medium",
       "tags": ["roblox", "executor", "security"],
       "description": "Game explorer that sweeps risky engine services, commonly used for executor detection and cleanup."
+    },
+    {
+      "file": "src/roblox/Amongus-Hook.luau",
+      "category": "roblox",
+      "difficulty": "hard",
+      "tags": ["roblox", "game", "amongus", "hook", "deobfuscated"],
+      "description": "Deobfuscated Among Us hook (Luraph v14.9); a ~1.1 MB parser stress case."
+    },
+    {
+      "file": "src/roblox/AniPhobia-script.luau",
+      "category": "roblox",
+      "difficulty": "hard",
+      "tags": ["roblox", "game", "automation", "ui"],
+      "description": "AniPhobia script with item and POI teleports, ESP visuals, and misc toggles behind a LinoriaLib UI."
+    },
+    {
+      "file": "src/roblox/Universal-Silent-Aim.luau",
+      "category": "roblox",
+      "difficulty": "medium",
+      "tags": ["roblox", "combat", "silent-aim", "ui"],
+      "description": "Universal silent aim with raycast targeting, FOV radius, prediction, and hit-chance settings."
+    },
+    {
+      "file": "src/roblox/UnnamedESP.luau",
+      "category": "roblox",
+      "difficulty": "medium",
+      "tags": ["roblox", "esp", "visuals", "drawing"],
+      "description": "Unnamed ESP: a Drawing-API overlay with player and object visuals plus a settings UI."
     },
     {
       "file": "src/detections/color3-hex.luau",
@@ -588,6 +623,2932 @@
       "difficulty": "medium",
       "tags": ["detection", "roblox", "signals", "instances"],
       "description": "Verifies BindableEvent arguments, connection, dispatch, and disconnection."
+    },
+    {
+      "file": "src/detections/check-assert-false-custom.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "assert", "false"],
+      "description": "Checks assert with false and custom message."
+    },
+    {
+      "file": "src/detections/check-assert-false.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "assert", "false"],
+      "description": "Checks assert with false values."
+    },
+    {
+      "file": "src/detections/check-assert-message-custom-text.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "assert", "message", "text"],
+      "description": "Checks assert with custom messages."
+    },
+    {
+      "file": "src/detections/check-assert-message-custom.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "assert", "message"],
+      "description": "Checks assert with custom messages."
+    },
+    {
+      "file": "src/detections/check-assert-message.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "assert", "message"],
+      "description": "Checks assert pass-through and failure messages."
+    },
+    {
+      "file": "src/detections/check-assert-truthy-values.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "assert", "truthy"],
+      "description": "Checks assert with truthy values."
+    },
+    {
+      "file": "src/detections/check-assert-truthy-zero-value.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "assert", "truthy", "zero"],
+      "description": "Checks assert with zero."
+    },
+    {
+      "file": "src/detections/check-assert-truthy-zero.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "assert", "truthy", "zero"],
+      "description": "Checks assert with zero."
+    },
+    {
+      "file": "src/detections/check-assert-truthy.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "assert", "truthy"],
+      "description": "Checks assert with truthy values."
+    },
+    {
+      "file": "src/detections/check-bit32-bor-band.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "bit32", "bor", "band"],
+      "description": "Checks bit32.bor and bit32.band combinations."
+    },
+    {
+      "file": "src/detections/check-bit32-btest.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "bit32", "btest"],
+      "description": "Checks bit32.btest behavior."
+    },
+    {
+      "file": "src/detections/check-bit32-count.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "bit32", "count"],
+      "description": "Checks bit32.countlz and bit32.countrz behavior."
+    },
+    {
+      "file": "src/detections/check-bit32-replace.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "bit32", "replace"],
+      "description": "Checks bit32.replace field substitution."
+    },
+    {
+      "file": "src/detections/check-bit32-rotate.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "bit32", "rotate"],
+      "description": "Checks bit32 rotation behavior."
+    },
+    {
+      "file": "src/detections/check-bit32-shifts.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "bit32", "shifts"],
+      "description": "Checks bit32 shift behavior including sign handling."
+    },
+    {
+      "file": "src/detections/check-buffer-bounds.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "buffer", "bounds"],
+      "description": "Checks buffer out-of-bounds errors."
+    },
+    {
+      "file": "src/detections/check-buffer-copy.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "buffer", "copy"],
+      "description": "Checks buffer.copy and buffer.len behavior."
+    },
+    {
+      "file": "src/detections/check-buffer-float.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "buffer", "float"],
+      "description": "Checks buffer floating-point round trips."
+    },
+    {
+      "file": "src/detections/check-buffer-fromstring.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "buffer", "fromstring"],
+      "description": "Checks buffer.fromstring and tostring round trips."
+    },
+    {
+      "file": "src/detections/check-buffer-read-write.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "buffer", "read", "write"],
+      "description": "Checks buffer integer read/write round trips."
+    },
+    {
+      "file": "src/detections/check-buffer-subbuffer.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "buffer", "subbuffer"],
+      "description": "Checks buffer.subbuffer behavior."
+    },
+    {
+      "file": "src/detections/check-closure-recursion-upvalue-increment.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "closures", "recursion", "upvalue", "increment"],
+      "description": "Checks recursive closures with upvalues."
+    },
+    {
+      "file": "src/detections/check-closure-recursion-upvalue.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "closures", "recursion", "upvalue"],
+      "description": "Checks recursive closures with upvalues."
+    },
+    {
+      "file": "src/detections/check-closure-recursion.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "closures", "recursion"],
+      "description": "Checks recursive closures capturing upvalues."
+    },
+    {
+      "file": "src/detections/check-closure-upvalues.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "closures", "upvalues"],
+      "description": "Checks closure upvalue capture behavior."
+    },
+    {
+      "file": "src/detections/check-collectgarbage-step.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "gc", "step"],
+      "description": "Checks collectgarbage count and collect behavior."
+    },
+    {
+      "file": "src/detections/check-collectgarbage.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "gc"],
+      "description": "Checks collectgarbage count and collect behavior."
+    },
+    {
+      "file": "src/detections/check-comparison-chains.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "comparisons", "chains"],
+      "description": "Checks chained comparison behavior."
+    },
+    {
+      "file": "src/detections/check-comparison-edges.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "comparisons"],
+      "description": "Checks cross-type comparison behavior."
+    },
+    {
+      "file": "src/detections/check-comparison-mixed.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "comparisons"],
+      "description": "Checks mixed-type comparison failures."
+    },
+    {
+      "file": "src/detections/check-concat-boolean.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "concatenation", "boolean"],
+      "description": "Checks concatenation with booleans and nil."
+    },
+    {
+      "file": "src/detections/check-concat-numbers.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "concatenation", "numbers"],
+      "description": "Checks concatenation with numbers."
+    },
+    {
+      "file": "src/detections/check-concat-separators.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "concatenation", "separators"],
+      "description": "Checks string concatenation edge behavior."
+    },
+    {
+      "file": "src/detections/check-coroutine-close-dead-status-check.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "close", "dead", "status"],
+      "description": "Checks coroutine.close on already dead coroutines."
+    },
+    {
+      "file": "src/detections/check-coroutine-close-dead-status.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "close", "dead", "status"],
+      "description": "Checks coroutine.close on already dead coroutines."
+    },
+    {
+      "file": "src/detections/check-coroutine-close-dead.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "close", "dead"],
+      "description": "Checks coroutine.close on a dead coroutine."
+    },
+    {
+      "file": "src/detections/check-coroutine-close-error-nil.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "close", "error", "nil"],
+      "description": "Checks coroutine.close error is nil."
+    },
+    {
+      "file": "src/detections/check-coroutine-close-error.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "close", "error"],
+      "description": "Checks coroutine.close error behavior."
+    },
+    {
+      "file": "src/detections/check-coroutine-close-running.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "close", "running"],
+      "description": "Checks coroutine.close on a running coroutine."
+    },
+    {
+      "file": "src/detections/check-coroutine-create-args.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "create", "args"],
+      "description": "Checks coroutine.create argument passing."
+    },
+    {
+      "file": "src/detections/check-coroutine-create-invalid-type.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "create", "invalid", "type"],
+      "description": "Checks coroutine.create with invalid types."
+    },
+    {
+      "file": "src/detections/check-coroutine-create-invalid.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "create", "invalid"],
+      "description": "Checks coroutine.create with invalid arguments."
+    },
+    {
+      "file": "src/detections/check-coroutine-double-resume-dead-thread.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "double", "resume", "dead"],
+      "description": "Checks resuming a dead coroutine."
+    },
+    {
+      "file": "src/detections/check-coroutine-double-resume-dead.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "double", "resume", "dead"],
+      "description": "Checks resuming a dead coroutine."
+    },
+    {
+      "file": "src/detections/check-coroutine-double-resume.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "double", "resume"],
+      "description": "Checks resuming a running coroutine."
+    },
+    {
+      "file": "src/detections/check-coroutine-error-message-string.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "error", "message", "string"],
+      "description": "Checks coroutine error message propagation."
+    },
+    {
+      "file": "src/detections/check-coroutine-error-message.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "error", "message"],
+      "description": "Checks coroutine error message propagation."
+    },
+    {
+      "file": "src/detections/check-coroutine-error.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "error"],
+      "description": "Checks coroutine.resume error propagation."
+    },
+    {
+      "file": "src/detections/check-coroutine-running-main-thread.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "running"],
+      "description": "Checks coroutine.running on the main thread."
+    },
+    {
+      "file": "src/detections/check-coroutine-running-main.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "running"],
+      "description": "Checks coroutine.running on the main thread."
+    },
+    {
+      "file": "src/detections/check-coroutine-running.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "running"],
+      "description": "Checks coroutine.running identity behavior."
+    },
+    {
+      "file": "src/detections/check-coroutine-status-dead-coroutine.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "status", "dead"],
+      "description": "Checks coroutine.status on dead coroutines."
+    },
+    {
+      "file": "src/detections/check-coroutine-status-dead.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "status", "dead"],
+      "description": "Checks coroutine.status on dead coroutines."
+    },
+    {
+      "file": "src/detections/check-coroutine-status-normal-suspended.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "status", "normal", "suspended"],
+      "description": "Checks coroutine.status on suspended coroutines."
+    },
+    {
+      "file": "src/detections/check-coroutine-status-normal.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "status", "normal"],
+      "description": "Checks coroutine.status on suspended coroutines."
+    },
+    {
+      "file": "src/detections/check-coroutine-status-running.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "status", "running"],
+      "description": "Checks coroutine.status on the running coroutine."
+    },
+    {
+      "file": "src/detections/check-coroutine-status.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "status"],
+      "description": "Checks coroutine.status transitions."
+    },
+    {
+      "file": "src/detections/check-coroutine-wrap-single-yield.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "wrap", "yield"],
+      "description": "Checks coroutine.wrap with single yield."
+    },
+    {
+      "file": "src/detections/check-coroutine-wrap-single.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "wrap"],
+      "description": "Checks coroutine.wrap with single yield."
+    },
+    {
+      "file": "src/detections/check-coroutine-wrap.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "wrap"],
+      "description": "Checks coroutine.wrap yield/resume pairing."
+    },
+    {
+      "file": "src/detections/check-coroutine-yield-values-empty-args.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "yield", "empty", "args"],
+      "description": "Checks coroutine yield with no values."
+    },
+    {
+      "file": "src/detections/check-coroutine-yield-values-empty.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "yield", "empty"],
+      "description": "Checks coroutine yield with no values."
+    },
+    {
+      "file": "src/detections/check-coroutine-yield-values.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "coroutine", "yield"],
+      "description": "Checks coroutine yield/resume value passing."
+    },
+    {
+      "file": "src/detections/check-debug-info-basic.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "debug", "info"],
+      "description": "Checks debug.info basic frame metadata."
+    },
+    {
+      "file": "src/detections/check-debug-info-current.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "debug", "info"],
+      "description": "Checks debug.info on the current frame."
+    },
+    {
+      "file": "src/detections/check-debug-info-flags.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "debug", "info", "flags"],
+      "description": "Checks debug.info combined flag output."
+    },
+    {
+      "file": "src/detections/check-debug-info-function.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "debug", "info", "function"],
+      "description": "Checks debug.info on functions."
+    },
+    {
+      "file": "src/detections/check-debug-traceback.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "debug", "traceback"],
+      "description": "Checks debug.traceback output shape."
+    },
+    {
+      "file": "src/detections/check-error-in-handler.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "errors", "handler"],
+      "description": "Checks behavior when the xpcall handler itself errors."
+    },
+    {
+      "file": "src/detections/check-error-in-pcall-nil-index.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "errors", "pcall", "nil", "index"],
+      "description": "Checks pcall with nil indexing."
+    },
+    {
+      "file": "src/detections/check-error-in-pcall.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "errors", "pcall"],
+      "description": "Checks error inside pcall-protected function."
+    },
+    {
+      "file": "src/detections/check-error-level-string-message.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "errors", "level", "string", "message"],
+      "description": "Checks error with string messages."
+    },
+    {
+      "file": "src/detections/check-error-level-string.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "errors", "level", "string"],
+      "description": "Checks error with string messages at different levels."
+    },
+    {
+      "file": "src/detections/check-error-level-table-message.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "errors", "level", "table", "message"],
+      "description": "Checks error with table messages."
+    },
+    {
+      "file": "src/detections/check-error-level-table.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "errors", "level", "table"],
+      "description": "Checks error with table messages."
+    },
+    {
+      "file": "src/detections/check-error-level-zero-message.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "errors", "level", "zero", "message"],
+      "description": "Checks error with level 0."
+    },
+    {
+      "file": "src/detections/check-error-level-zero.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "errors", "level", "zero"],
+      "description": "Checks error with level 0."
+    },
+    {
+      "file": "src/detections/check-error-level.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "errors", "level"],
+      "description": "Checks error levels and message tables."
+    },
+    {
+      "file": "src/detections/check-escape-null-byte-character.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "null", "byte", "character"],
+      "description": "Checks null byte escapes."
+    },
+    {
+      "file": "src/detections/check-escape-null-byte.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "null", "byte"],
+      "description": "Checks null byte escapes."
+    },
+    {
+      "file": "src/detections/check-escape-null.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "null"],
+      "description": "Checks null byte escapes."
+    },
+    {
+      "file": "src/detections/check-escape-sequences.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "sequences"],
+      "description": "Checks string escape sequence behavior."
+    },
+    {
+      "file": "src/detections/check-float-comparisons-precision-sum.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "numbers", "comparisons", "precision", "sum"],
+      "description": "Checks float comparison precision."
+    },
+    {
+      "file": "src/detections/check-float-comparisons-precision.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "numbers", "comparisons", "precision"],
+      "description": "Checks float comparison precision."
+    },
+    {
+      "file": "src/detections/check-float-comparisons.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "comparisons"],
+      "description": "Checks float comparison behavior."
+    },
+    {
+      "file": "src/detections/check-float-precision.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "numbers", "precision"],
+      "description": "Checks float precision edge behavior."
+    },
+    {
+      "file": "src/detections/check-function-arity-extra-arguments.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "functions", "arity", "extra", "arguments"],
+      "description": "Checks function calls with extra arguments."
+    },
+    {
+      "file": "src/detections/check-function-arity-extra.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "functions", "arity", "extra"],
+      "description": "Checks function calls with extra arguments."
+    },
+    {
+      "file": "src/detections/check-function-arity.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "functions", "arity"],
+      "description": "Checks function parameter count behavior."
+    },
+    {
+      "file": "src/detections/check-function-multiple-returns-table-expand-values.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "functions", "multiple", "returns", "table"],
+      "description": "Checks multiple returns in table constructors."
+    },
+    {
+      "file": "src/detections/check-function-multiple-returns-table-expand.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "functions", "multiple", "returns", "table"],
+      "description": "Checks multiple returns in table constructors."
+    },
+    {
+      "file": "src/detections/check-function-multiple-returns-table.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "functions", "multiple", "returns", "table"],
+      "description": "Checks multiple returns in table constructors."
+    },
+    {
+      "file": "src/detections/check-function-multiple-returns.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "functions", "multiple", "returns"],
+      "description": "Checks multiple return truncation behavior."
+    },
+    {
+      "file": "src/detections/check-gcinfo-growth.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "gc", "growth"],
+      "description": "Checks gcinfo reflects allocation growth."
+    },
+    {
+      "file": "src/detections/check-gcinfo.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "gc"],
+      "description": "Checks gcinfo returns a plausible byte count."
+    },
+    {
+      "file": "src/detections/check-generic-for-nil.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "control-flow", "nil"],
+      "description": "Checks generic for termination on nil values."
+    },
+    {
+      "file": "src/detections/check-if-expression-nested-false-condition.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "if-expressions", "expression", "nested", "false"],
+      "description": "Checks nested if-expressions with false conditions."
+    },
+    {
+      "file": "src/detections/check-if-expression-nested-false.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "if-expressions", "expression", "nested", "false"],
+      "description": "Checks nested if-expressions with false conditions."
+    },
+    {
+      "file": "src/detections/check-if-expression-nested.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "if-expressions", "expression", "nested"],
+      "description": "Checks nested if-expressions."
+    },
+    {
+      "file": "src/detections/check-if-expression.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "if-expressions", "expression"],
+      "description": "Checks if-expression truthiness rules."
+    },
+    {
+      "file": "src/detections/check-integer-divide-zero-float-value.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "divide", "zero", "float"],
+      "description": "Checks integer division by zero float."
+    },
+    {
+      "file": "src/detections/check-integer-divide-zero-float.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "divide", "zero", "float"],
+      "description": "Checks integer division by zero float."
+    },
+    {
+      "file": "src/detections/check-integer-divide-zero.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "divide", "zero"],
+      "description": "Checks integer division by zero behavior."
+    },
+    {
+      "file": "src/detections/check-integer-division.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "division"],
+      "description": "Checks integer division and modulo operators."
+    },
+    {
+      "file": "src/detections/check-integer-modulo-negative-dividend.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "modulo", "negative", "dividend"],
+      "description": "Checks integer modulo with negative operands."
+    },
+    {
+      "file": "src/detections/check-integer-modulo-negative.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "modulo", "negative"],
+      "description": "Checks integer modulo with negative operands."
+    },
+    {
+      "file": "src/detections/check-integer-modulo.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "modulo"],
+      "description": "Checks integer modulo operator behavior."
+    },
+    {
+      "file": "src/detections/check-integer-overflow-wrap-negative-bound.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "overflow", "wrap", "negative"],
+      "description": "Checks integer underflow promotion."
+    },
+    {
+      "file": "src/detections/check-integer-overflow-wrap-negative.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "overflow", "wrap", "negative"],
+      "description": "Checks integer underflow promotion."
+    },
+    {
+      "file": "src/detections/check-integer-overflow-wrap.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "numbers", "overflow", "wrap"],
+      "description": "Checks integer boundary promotion to floats."
+    },
+    {
+      "file": "src/detections/check-integer-overflow.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "numbers", "overflow"],
+      "description": "Checks integer boundary behavior."
+    },
+    {
+      "file": "src/detections/check-interpolated-strings.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings"],
+      "description": "Checks interpolated string behavior."
+    },
+    {
+      "file": "src/detections/check-interpolated-types-boolean-values.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "types", "boolean"],
+      "description": "Checks interpolated boolean values."
+    },
+    {
+      "file": "src/detections/check-interpolated-types-boolean.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "types", "boolean"],
+      "description": "Checks interpolated boolean values."
+    },
+    {
+      "file": "src/detections/check-interpolated-types.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "types"],
+      "description": "Checks interpolated string type coercion."
+    },
+    {
+      "file": "src/detections/check-logical-operators.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "logical-operators", "operators"],
+      "description": "Checks and/or short-circuit and return values."
+    },
+    {
+      "file": "src/detections/check-logical-precedence-and-or-binding.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "logical-operators", "precedence", "or", "binding"],
+      "description": "Checks and/or precedence."
+    },
+    {
+      "file": "src/detections/check-logical-precedence-and-or.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "logical-operators", "precedence", "or"],
+      "description": "Checks and/or precedence."
+    },
+    {
+      "file": "src/detections/check-logical-precedence.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "logical-operators", "precedence"],
+      "description": "Checks and/or precedence behavior."
+    },
+    {
+      "file": "src/detections/check-long-bracket-nested-levels-depth.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "bracket", "nested", "levels"],
+      "description": "Checks nested long bracket levels."
+    },
+    {
+      "file": "src/detections/check-long-bracket-nested-levels.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "bracket", "nested", "levels"],
+      "description": "Checks nested long bracket levels."
+    },
+    {
+      "file": "src/detections/check-long-bracket-nested.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "bracket", "nested"],
+      "description": "Checks nested long bracket levels."
+    },
+    {
+      "file": "src/detections/check-long-bracket-strings.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "bracket"],
+      "description": "Checks long bracket string behavior."
+    },
+    {
+      "file": "src/detections/check-math-abs.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "abs"],
+      "description": "Checks math.abs behavior."
+    },
+    {
+      "file": "src/detections/check-math-atan2-zero-arguments.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "atan2", "zero", "arguments"],
+      "description": "Checks math.atan2 with zero arguments."
+    },
+    {
+      "file": "src/detections/check-math-atan2-zero.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "atan2", "zero"],
+      "description": "Checks math.atan2 with zero arguments."
+    },
+    {
+      "file": "src/detections/check-math-atan2.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "atan2"],
+      "description": "Checks math.atan2 quadrant behavior."
+    },
+    {
+      "file": "src/detections/check-math-exp-log.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "exp", "log"],
+      "description": "Checks math.exp and math.log behavior."
+    },
+    {
+      "file": "src/detections/check-math-floor-ceil.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "floor", "ceil"],
+      "description": "Checks math.floor and math.ceil behavior."
+    },
+    {
+      "file": "src/detections/check-math-floor-integer-value.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "floor", "integer"],
+      "description": "Checks math.floor on integer values."
+    },
+    {
+      "file": "src/detections/check-math-floor-integer.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "floor", "integer"],
+      "description": "Checks math.floor on integers."
+    },
+    {
+      "file": "src/detections/check-math-fmod-zero-divisor.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "fmod", "zero", "divisor"],
+      "description": "Checks math.fmod with zero divisor."
+    },
+    {
+      "file": "src/detections/check-math-fmod-zero.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "fmod", "zero"],
+      "description": "Checks math.fmod with zero divisor."
+    },
+    {
+      "file": "src/detections/check-math-fmod.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "fmod"],
+      "description": "Checks math.fmod behavior."
+    },
+    {
+      "file": "src/detections/check-math-huge-comparison-greater.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "huge", "comparison", "greater"],
+      "description": "Checks math.huge comparisons."
+    },
+    {
+      "file": "src/detections/check-math-huge-comparison.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "huge", "comparison"],
+      "description": "Checks math.huge comparisons."
+    },
+    {
+      "file": "src/detections/check-math-huge.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "huge"],
+      "description": "Checks math.huge and negative zero behavior."
+    },
+    {
+      "file": "src/detections/check-math-isnan-finite-combination.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "isnan", "finite", "combination"],
+      "description": "Checks math.isnan and math.isfinite combinations."
+    },
+    {
+      "file": "src/detections/check-math-isnan-finite.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "isnan", "finite"],
+      "description": "Checks math.isnan and math.isfinite combinations."
+    },
+    {
+      "file": "src/detections/check-math-isnan.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "isnan"],
+      "description": "Checks math.isnan and math.isfinite behavior."
+    },
+    {
+      "file": "src/detections/check-math-ldexp-zero-exponent.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "ldexp", "zero", "exponent"],
+      "description": "Checks math.ldexp with zero exponent."
+    },
+    {
+      "file": "src/detections/check-math-ldexp-zero.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "ldexp", "zero"],
+      "description": "Checks math.ldexp with zero exponent."
+    },
+    {
+      "file": "src/detections/check-math-ldexp.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "ldexp"],
+      "description": "Checks math.ldexp scaling behavior."
+    },
+    {
+      "file": "src/detections/check-math-max-min.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "max", "min"],
+      "description": "Checks math.max and math.min behavior."
+    },
+    {
+      "file": "src/detections/check-math-modf-integer-part.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "modf", "integer", "part"],
+      "description": "Checks math.modf on integers."
+    },
+    {
+      "file": "src/detections/check-math-modf-integer.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "modf", "integer"],
+      "description": "Checks math.modf on integers."
+    },
+    {
+      "file": "src/detections/check-math-modf.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "modf"],
+      "description": "Checks math.modf integer/fraction split."
+    },
+    {
+      "file": "src/detections/check-math-pow-zero-exponent.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "pow", "zero", "exponent"],
+      "description": "Checks math.pow with zero exponent."
+    },
+    {
+      "file": "src/detections/check-math-pow-zero.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "pow", "zero"],
+      "description": "Checks math.pow with zero exponent."
+    },
+    {
+      "file": "src/detections/check-math-pow.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "pow"],
+      "description": "Checks math.pow behavior."
+    },
+    {
+      "file": "src/detections/check-math-random-bounds.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "math", "random", "bounds"],
+      "description": "Checks bounded math.random behavior."
+    },
+    {
+      "file": "src/detections/check-math-randomseed-reset-seed.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "math", "randomseed", "reset", "seed"],
+      "description": "Checks math.randomseed reset with same seed."
+    },
+    {
+      "file": "src/detections/check-math-randomseed-reset.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "math", "randomseed", "reset"],
+      "description": "Checks math.randomseed reset behavior."
+    },
+    {
+      "file": "src/detections/check-math-randomseed.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "math", "randomseed"],
+      "description": "Checks math.randomseed determinism."
+    },
+    {
+      "file": "src/detections/check-math-sin-cos.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "sin", "cos"],
+      "description": "Checks math.sin and math.cos behavior."
+    },
+    {
+      "file": "src/detections/check-math-sqrt.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "math", "sqrt"],
+      "description": "Checks math.sqrt behavior."
+    },
+    {
+      "file": "src/detections/check-method-call-syntax-chain-methods.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "methods", "call", "syntax", "chain"],
+      "description": "Checks method call chaining."
+    },
+    {
+      "file": "src/detections/check-method-call-syntax-chain.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "methods", "call", "syntax", "chain"],
+      "description": "Checks method call chaining."
+    },
+    {
+      "file": "src/detections/check-method-call-syntax.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "methods", "call", "syntax"],
+      "description": "Checks method call syntax behavior."
+    },
+    {
+      "file": "src/detections/check-newproxy-default.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "newproxy"],
+      "description": "Checks newproxy default metatable behavior."
+    },
+    {
+      "file": "src/detections/check-newproxy-namecall.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "newproxy", "namecall"],
+      "description": "Checks newproxy __namecall behavior."
+    },
+    {
+      "file": "src/detections/check-newproxy.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "newproxy"],
+      "description": "Checks newproxy metatable behavior."
+    },
+    {
+      "file": "src/detections/check-next-modify-during-iteration-single.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "iteration", "modify", "during"],
+      "description": "Checks next during iteration with modifications."
+    },
+    {
+      "file": "src/detections/check-next-modify-during-iteration.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "iteration", "modify", "during"],
+      "description": "Checks next during iteration with modifications."
+    },
+    {
+      "file": "src/detections/check-next-modify.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "iteration", "modify"],
+      "description": "Checks next behavior during iteration."
+    },
+    {
+      "file": "src/detections/check-next-pairs.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "iteration", "pairs"],
+      "description": "Checks next and pairs iteration behavior."
+    },
+    {
+      "file": "src/detections/check-not-comparison-false-result.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "logical-operators", "comparison", "false"],
+      "description": "Checks not with false comparisons."
+    },
+    {
+      "file": "src/detections/check-not-comparison-false.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "logical-operators", "comparison", "false"],
+      "description": "Checks not with false comparisons."
+    },
+    {
+      "file": "src/detections/check-not-comparison.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "logical-operators", "comparison"],
+      "description": "Checks not combined with comparisons."
+    },
+    {
+      "file": "src/detections/check-not-operator.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "logical-operators", "operator"],
+      "description": "Checks not operator behavior."
+    },
+    {
+      "file": "src/detections/check-number-comparisons-nan-inequality.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "comparisons", "nan", "inequality"],
+      "description": "Checks NaN comparisons."
+    },
+    {
+      "file": "src/detections/check-number-comparisons-nan.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "comparisons", "nan"],
+      "description": "Checks NaN comparisons."
+    },
+    {
+      "file": "src/detections/check-number-comparisons.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "comparisons"],
+      "description": "Checks numeric comparison edge behavior."
+    },
+    {
+      "file": "src/detections/check-number-literals-edge-hex-large.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "literals", "hex", "large"],
+      "description": "Checks large hex literals."
+    },
+    {
+      "file": "src/detections/check-number-literals-edge-hex.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "literals", "hex"],
+      "description": "Checks large hex literals."
+    },
+    {
+      "file": "src/detections/check-number-literals-edge.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "literals"],
+      "description": "Checks numeric literal edge forms."
+    },
+    {
+      "file": "src/detections/check-number-literals.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "numbers", "literals"],
+      "description": "Checks numeric literal forms."
+    },
+    {
+      "file": "src/detections/check-numeric-for-edge.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "control-flow"],
+      "description": "Checks numeric for loop edge behavior."
+    },
+    {
+      "file": "src/detections/check-numeric-for-float-step-increment.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "control-flow", "float", "step", "increment"],
+      "description": "Checks numeric for with float step."
+    },
+    {
+      "file": "src/detections/check-numeric-for-float-step.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "control-flow", "float", "step"],
+      "description": "Checks numeric for with float step."
+    },
+    {
+      "file": "src/detections/check-numeric-for-float.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "control-flow", "float"],
+      "description": "Checks numeric for with float bounds."
+    },
+    {
+      "file": "src/detections/check-pairs-ipairs-mixed-nil.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "iteration", "ipairs", "nil"],
+      "description": "Checks ipairs on tables with nil holes."
+    },
+    {
+      "file": "src/detections/check-pairs-ipairs-mixed.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "iteration", "ipairs"],
+      "description": "Checks ipairs on tables with nil holes."
+    },
+    {
+      "file": "src/detections/check-pairs-ipairs.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "iteration", "ipairs"],
+      "description": "Checks pairs and ipairs iteration."
+    },
+    {
+      "file": "src/detections/check-pcall-error-nested-shape.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "pcall", "error", "nested", "shape"],
+      "description": "Checks nested pcall error shape."
+    },
+    {
+      "file": "src/detections/check-pcall-error-nested.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "pcall", "error", "nested"],
+      "description": "Checks nested error propagation through pcall."
+    },
+    {
+      "file": "src/detections/check-pcall-error-obj-fields-access.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "pcall", "error", "obj", "fields"],
+      "description": "Checks pcall with error object fields."
+    },
+    {
+      "file": "src/detections/check-pcall-error-obj-fields.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "pcall", "error", "obj", "fields"],
+      "description": "Checks pcall with error object fields."
+    },
+    {
+      "file": "src/detections/check-pcall-error-obj.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "pcall", "error", "obj"],
+      "description": "Checks pcall with error objects."
+    },
+    {
+      "file": "src/detections/check-pcall-error-string-simple.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "pcall", "error", "string"],
+      "description": "Checks pcall with simple string errors."
+    },
+    {
+      "file": "src/detections/check-pcall-error-string.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "pcall", "error", "string"],
+      "description": "Checks pcall with string errors."
+    },
+    {
+      "file": "src/detections/check-pcall-error-value.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "pcall", "error"],
+      "description": "Checks pcall error value shapes."
+    },
+    {
+      "file": "src/detections/check-pcall-nested-empty-function.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "pcall", "nested", "empty", "function"],
+      "description": "Checks nested pcall with empty functions."
+    },
+    {
+      "file": "src/detections/check-pcall-nested-empty.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "pcall", "nested", "empty"],
+      "description": "Checks nested pcall with empty functions."
+    },
+    {
+      "file": "src/detections/check-pcall-nested.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "pcall", "nested"],
+      "description": "Checks nested pcall behavior."
+    },
+    {
+      "file": "src/detections/check-pcall-protected-call.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "pcall", "protected", "call"],
+      "description": "Checks pcall with multiple arguments."
+    },
+    {
+      "file": "src/detections/check-pcall-protected-table-arg.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "pcall", "protected", "table", "arg"],
+      "description": "Checks pcall with table arguments."
+    },
+    {
+      "file": "src/detections/check-pcall-protected-table.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "pcall", "protected", "table"],
+      "description": "Checks pcall with table arguments."
+    },
+    {
+      "file": "src/detections/check-pcall-return-values.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "pcall", "return"],
+      "description": "Checks pcall return value shapes."
+    },
+    {
+      "file": "src/detections/check-random-integer-bounds.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "random", "integer", "bounds"],
+      "description": "Checks Random integer bounds behavior."
+    },
+    {
+      "file": "src/detections/check-random-new.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "random", "new"],
+      "description": "Checks Random.new determinism."
+    },
+    {
+      "file": "src/detections/check-rawequal-interning.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "equality", "interning"],
+      "description": "Checks rawequal identity versus equality behavior."
+    },
+    {
+      "file": "src/detections/check-rawlen-string.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "string"],
+      "description": "Checks rawlen on strings."
+    },
+    {
+      "file": "src/detections/check-rawlen.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables"],
+      "description": "Checks rawlen behavior on tables and metamethods."
+    },
+    {
+      "file": "src/detections/check-rawset-protected-bypass-direct.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "protected", "bypass", "direct"],
+      "description": "Checks rawset bypassing __newindex."
+    },
+    {
+      "file": "src/detections/check-rawset-protected-bypass.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "protected", "bypass"],
+      "description": "Checks rawset bypassing __newindex."
+    },
+    {
+      "file": "src/detections/check-rawset-protected.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "protected"],
+      "description": "Checks rawset on tables with __newindex."
+    },
+    {
+      "file": "src/detections/check-recursive-function.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "functions", "function"],
+      "description": "Checks recursive function behavior."
+    },
+    {
+      "file": "src/detections/check-recursive-mutual-even-odd-check.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "functions", "mutual", "even", "odd"],
+      "description": "Checks mutually recursive functions."
+    },
+    {
+      "file": "src/detections/check-recursive-mutual-even-odd.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "functions", "mutual", "even", "odd"],
+      "description": "Checks mutually recursive functions."
+    },
+    {
+      "file": "src/detections/check-recursive-mutual.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "functions", "mutual"],
+      "description": "Checks mutually recursive functions."
+    },
+    {
+      "file": "src/detections/check-repeat-until-scope-inner-variable.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "control-flow", "until", "scope", "inner"],
+      "description": "Checks repeat-until with inner scope."
+    },
+    {
+      "file": "src/detections/check-repeat-until-scope-inner.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "control-flow", "until", "scope", "inner"],
+      "description": "Checks repeat-until with inner scope."
+    },
+    {
+      "file": "src/detections/check-repeat-until-scope.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "control-flow", "until", "scope"],
+      "description": "Checks repeat-until variable scoping."
+    },
+    {
+      "file": "src/detections/check-repeat-until.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "control-flow", "until"],
+      "description": "Checks repeat-until loop behavior."
+    },
+    {
+      "file": "src/detections/check-select-count-nil.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "select", "count", "nil"],
+      "description": "Checks select \"#\" with nil arguments."
+    },
+    {
+      "file": "src/detections/check-select-edges.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "select"],
+      "description": "Checks select edge cases beyond basic indexing."
+    },
+    {
+      "file": "src/detections/check-select-negative-past-start-index.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "select", "negative", "past", "start"],
+      "description": "Checks select with negative index past start."
+    },
+    {
+      "file": "src/detections/check-select-negative-past-start.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "select", "negative", "past", "start"],
+      "description": "Checks select with negative index past start."
+    },
+    {
+      "file": "src/detections/check-select-negative.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "select", "negative"],
+      "description": "Checks negative select indexing."
+    },
+    {
+      "file": "src/detections/check-setmetatable-add.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "metatables", "add"],
+      "description": "Checks __add metamethod dispatch."
+    },
+    {
+      "file": "src/detections/check-setmetatable-call.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "metatables", "call"],
+      "description": "Checks __call metamethod dispatch."
+    },
+    {
+      "file": "src/detections/check-setmetatable-compare.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "metatables", "compare"],
+      "description": "Checks __eq metamethod dispatch."
+    },
+    {
+      "file": "src/detections/check-setmetatable-concat.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "metatables", "concat"],
+      "description": "Checks __concat metamethod dispatch."
+    },
+    {
+      "file": "src/detections/check-setmetatable-frozen.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "metatables", "frozen"],
+      "description": "Checks __metatable protection and raw access."
+    },
+    {
+      "file": "src/detections/check-setmetatable-index-chain-depth-level.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "metatables", "index", "chain", "depth"],
+      "description": "Checks deep __index chains."
+    },
+    {
+      "file": "src/detections/check-setmetatable-index-chain-depth.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "metatables", "index", "chain", "depth"],
+      "description": "Checks deep __index chains."
+    },
+    {
+      "file": "src/detections/check-setmetatable-index-chain.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "metatables", "index", "chain"],
+      "description": "Checks __index chaining behavior."
+    },
+    {
+      "file": "src/detections/check-setmetatable-iterator.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "metatables", "iterator"],
+      "description": "Checks __call-based iterator metamethods."
+    },
+    {
+      "file": "src/detections/check-setmetatable-newindex-log-entries.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "metatables", "newindex", "log", "entries"],
+      "description": "Checks __newindex logging behavior."
+    },
+    {
+      "file": "src/detections/check-setmetatable-newindex-log.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "metatables", "newindex", "log"],
+      "description": "Checks __newindex logging behavior."
+    },
+    {
+      "file": "src/detections/check-setmetatable-newindex.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "metatables", "newindex"],
+      "description": "Checks __newindex metamethod dispatch."
+    },
+    {
+      "file": "src/detections/check-setmetatable-rawget.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "metatables", "rawget"],
+      "description": "Checks rawget and rawset bypass metamethods."
+    },
+    {
+      "file": "src/detections/check-string-byte.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "byte"],
+      "description": "Checks string.byte indexing and range behavior."
+    },
+    {
+      "file": "src/detections/check-string-bytes-mutation.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "bytes", "mutation"],
+      "description": "Checks string immutability and byte access."
+    },
+    {
+      "file": "src/detections/check-string-bytes-range-partial-values.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "bytes", "range"],
+      "description": "Checks string.byte with partial ranges."
+    },
+    {
+      "file": "src/detections/check-string-bytes-range-partial.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "bytes", "range"],
+      "description": "Checks string.byte with partial ranges."
+    },
+    {
+      "file": "src/detections/check-string-bytes-range.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "bytes", "range"],
+      "description": "Checks string.byte with ranges."
+    },
+    {
+      "file": "src/detections/check-string-char-boundary-max.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "char", "boundary", "max"],
+      "description": "Checks string.char at maximum byte value."
+    },
+    {
+      "file": "src/detections/check-string-char-boundary.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "char", "boundary"],
+      "description": "Checks string.char boundary values."
+    },
+    {
+      "file": "src/detections/check-string-char-single-byte-value.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "char", "byte"],
+      "description": "Checks string.char with single byte value."
+    },
+    {
+      "file": "src/detections/check-string-char-single-byte.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "char", "byte"],
+      "description": "Checks string.char with single byte."
+    },
+    {
+      "file": "src/detections/check-string-char-single.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "char"],
+      "description": "Checks string.char with single arguments."
+    },
+    {
+      "file": "src/detections/check-string-comparisons-case-order.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "comparisons", "order"],
+      "description": "Checks string case comparisons."
+    },
+    {
+      "file": "src/detections/check-string-comparisons-case.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "comparisons"],
+      "description": "Checks string case comparisons."
+    },
+    {
+      "file": "src/detections/check-string-comparisons.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "comparisons"],
+      "description": "Checks string comparison behavior."
+    },
+    {
+      "file": "src/detections/check-string-find-anchors.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "find", "anchors"],
+      "description": "Checks string.find with anchored patterns."
+    },
+    {
+      "file": "src/detections/check-string-find-captures-empty-pattern.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "find", "captures", "empty"],
+      "description": "Checks string.find with empty captures."
+    },
+    {
+      "file": "src/detections/check-string-find-captures-empty.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "find", "captures", "empty"],
+      "description": "Checks string.find with empty captures."
+    },
+    {
+      "file": "src/detections/check-string-find-captures.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "find", "captures"],
+      "description": "Checks string.find capture positions."
+    },
+    {
+      "file": "src/detections/check-string-find-empty-pattern-position.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "find", "empty", "pattern"],
+      "description": "Checks string.find with empty patterns."
+    },
+    {
+      "file": "src/detections/check-string-find-empty-pattern.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "find", "empty", "pattern"],
+      "description": "Checks string.find with empty patterns."
+    },
+    {
+      "file": "src/detections/check-string-find-empty.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "find", "empty"],
+      "description": "Checks string.find with empty patterns."
+    },
+    {
+      "file": "src/detections/check-string-find-init.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "find", "init"],
+      "description": "Checks string.find init argument."
+    },
+    {
+      "file": "src/detections/check-string-find-plain.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "find", "plain"],
+      "description": "Checks string.find plain-text mode behavior."
+    },
+    {
+      "file": "src/detections/check-string-format-escape-percent.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "format", "escape", "percent"],
+      "description": "Checks string.format percent escaping."
+    },
+    {
+      "file": "src/detections/check-string-format-escape.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "format", "escape"],
+      "description": "Checks string.format percent escaping."
+    },
+    {
+      "file": "src/detections/check-string-format-invalid.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "format", "invalid"],
+      "description": "Checks string.format invalid specifier behavior."
+    },
+    {
+      "file": "src/detections/check-string-format-precision-decimal.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "format", "precision", "decimal"],
+      "description": "Checks string.format decimal precision."
+    },
+    {
+      "file": "src/detections/check-string-format-precision.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "format", "precision"],
+      "description": "Checks string.format precision behavior."
+    },
+    {
+      "file": "src/detections/check-string-format-width-zero-padding.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "format", "width", "zero"],
+      "description": "Checks string.format with zero width."
+    },
+    {
+      "file": "src/detections/check-string-format-width-zero.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "format", "width", "zero"],
+      "description": "Checks string.format with zero width."
+    },
+    {
+      "file": "src/detections/check-string-format-width.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "format", "width"],
+      "description": "Checks string.format width and padding."
+    },
+    {
+      "file": "src/detections/check-string-format.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "format"],
+      "description": "Checks string.format specifier behavior."
+    },
+    {
+      "file": "src/detections/check-string-gmatch.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "gmatch"],
+      "description": "Checks string.gmatch iteration behavior."
+    },
+    {
+      "file": "src/detections/check-string-gsub-capture-reference-swap.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "gsub", "capture", "reference"],
+      "description": "Checks string.gsub capture references."
+    },
+    {
+      "file": "src/detections/check-string-gsub-capture-reference.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "gsub", "capture", "reference"],
+      "description": "Checks string.gsub capture references."
+    },
+    {
+      "file": "src/detections/check-string-gsub-capture.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "gsub", "capture"],
+      "description": "Checks string.gsub capture references."
+    },
+    {
+      "file": "src/detections/check-string-gsub-count.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "gsub", "count"],
+      "description": "Checks string.gsub limit argument."
+    },
+    {
+      "file": "src/detections/check-string-gsub-empty-pattern-replace.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "gsub", "empty", "pattern"],
+      "description": "Checks string.gsub with empty patterns."
+    },
+    {
+      "file": "src/detections/check-string-gsub-empty-pattern.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "gsub", "empty", "pattern"],
+      "description": "Checks string.gsub with empty patterns."
+    },
+    {
+      "file": "src/detections/check-string-gsub-empty.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "gsub", "empty"],
+      "description": "Checks string.gsub with empty patterns."
+    },
+    {
+      "file": "src/detections/check-string-gsub-function.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "gsub", "function"],
+      "description": "Checks string.gsub with a function replacement."
+    },
+    {
+      "file": "src/detections/check-string-gsub.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "gsub"],
+      "description": "Checks string.gsub replacement and count behavior."
+    },
+    {
+      "file": "src/detections/check-string-length-unicode-multibyte-chars.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "length", "unicode", "multibyte"],
+      "description": "Checks # on multibyte strings."
+    },
+    {
+      "file": "src/detections/check-string-length-unicode-multibyte.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "length", "unicode", "multibyte"],
+      "description": "Checks # on multibyte strings."
+    },
+    {
+      "file": "src/detections/check-string-length-unicode.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "length", "unicode"],
+      "description": "Checks # on multibyte strings."
+    },
+    {
+      "file": "src/detections/check-string-length.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "length"],
+      "description": "Checks the # string length operator."
+    },
+    {
+      "file": "src/detections/check-string-match-anchors-fail-start.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "match", "anchors", "fail"],
+      "description": "Checks string.match with failed start anchors."
+    },
+    {
+      "file": "src/detections/check-string-match-anchors-fail.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "match", "anchors", "fail"],
+      "description": "Checks string.match with failed anchors."
+    },
+    {
+      "file": "src/detections/check-string-match-anchors.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "match", "anchors"],
+      "description": "Checks string.match anchored patterns."
+    },
+    {
+      "file": "src/detections/check-string-match-empty-pattern.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "match", "empty", "pattern"],
+      "description": "Checks string.match with empty patterns."
+    },
+    {
+      "file": "src/detections/check-string-match-empty.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "match", "empty"],
+      "description": "Checks string.match with empty patterns."
+    },
+    {
+      "file": "src/detections/check-string-match-multicapture.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "match", "multicapture"],
+      "description": "Checks string.match with multiple captures."
+    },
+    {
+      "file": "src/detections/check-string-pattern-balances.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "pattern", "balances"],
+      "description": "Checks Lua pattern balanced matches."
+    },
+    {
+      "file": "src/detections/check-string-pattern-classes-empty-string.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "pattern", "classes", "empty"],
+      "description": "Checks string pattern classes on empty strings."
+    },
+    {
+      "file": "src/detections/check-string-pattern-classes-empty.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "pattern", "classes", "empty"],
+      "description": "Checks string pattern classes on empty strings."
+    },
+    {
+      "file": "src/detections/check-string-pattern-classes.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "pattern", "classes"],
+      "description": "Checks Lua pattern character classes."
+    },
+    {
+      "file": "src/detections/check-string-pattern-quantifiers.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "pattern", "quantifiers"],
+      "description": "Checks Lua pattern quantifiers."
+    },
+    {
+      "file": "src/detections/check-string-rep-multibyte-char.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "rep", "multibyte", "char"],
+      "description": "Checks string.rep with multibyte characters."
+    },
+    {
+      "file": "src/detections/check-string-rep-multibyte.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "rep", "multibyte"],
+      "description": "Checks string.rep with multibyte characters."
+    },
+    {
+      "file": "src/detections/check-string-rep-single-char.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "rep", "char"],
+      "description": "Checks string.rep with single character."
+    },
+    {
+      "file": "src/detections/check-string-rep-single-character.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "rep", "character"],
+      "description": "Checks string.rep with single character."
+    },
+    {
+      "file": "src/detections/check-string-rep-single.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "rep"],
+      "description": "Checks string.rep with single repetitions."
+    },
+    {
+      "file": "src/detections/check-string-reverse-empty-string.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "reverse", "empty"],
+      "description": "Checks string.reverse on empty strings."
+    },
+    {
+      "file": "src/detections/check-string-reverse-empty.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "reverse", "empty"],
+      "description": "Checks string.reverse on empty strings."
+    },
+    {
+      "file": "src/detections/check-string-reverse.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "reverse"],
+      "description": "Checks string.reverse behavior."
+    },
+    {
+      "file": "src/detections/check-string-split-empty-input.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "split", "empty", "input"],
+      "description": "Checks string.split with empty input."
+    },
+    {
+      "file": "src/detections/check-string-split-empty.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "split", "empty"],
+      "description": "Checks string.split with empty strings."
+    },
+    {
+      "file": "src/detections/check-string-split.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "split"],
+      "description": "Checks string.split behavior."
+    },
+    {
+      "file": "src/detections/check-string-sub-boundaries-full.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "sub", "boundaries", "full"],
+      "description": "Checks string.sub full range."
+    },
+    {
+      "file": "src/detections/check-string-sub-boundaries.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "strings", "sub", "boundaries"],
+      "description": "Checks string.sub boundary behavior."
+    },
+    {
+      "file": "src/detections/check-string-sub-negative.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "strings", "sub", "negative"],
+      "description": "Checks string.sub negative index behavior."
+    },
+    {
+      "file": "src/detections/check-table-clear-empty-table.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "clear", "empty"],
+      "description": "Checks table.clear on empty tables."
+    },
+    {
+      "file": "src/detections/check-table-clear-empty.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "clear", "empty"],
+      "description": "Checks table.clear on empty tables."
+    },
+    {
+      "file": "src/detections/check-table-clear.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "clear"],
+      "description": "Checks table.clear empties tables in place."
+    },
+    {
+      "file": "src/detections/check-table-comparisons-identity-same.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "comparisons", "identity"],
+      "description": "Checks table identity comparisons."
+    },
+    {
+      "file": "src/detections/check-table-comparisons-identity.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "comparisons", "identity"],
+      "description": "Checks table identity comparisons."
+    },
+    {
+      "file": "src/detections/check-table-comparisons.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "comparisons"],
+      "description": "Checks table equality behavior."
+    },
+    {
+      "file": "src/detections/check-table-concat-empty-table.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "concat", "empty"],
+      "description": "Checks table.concat on empty tables."
+    },
+    {
+      "file": "src/detections/check-table-concat-empty.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "concat", "empty"],
+      "description": "Checks table.concat on empty tables."
+    },
+    {
+      "file": "src/detections/check-table-concat-numbers.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "concat", "numbers"],
+      "description": "Checks table.concat with numeric values."
+    },
+    {
+      "file": "src/detections/check-table-concat.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "concat"],
+      "description": "Checks table.concat behavior."
+    },
+    {
+      "file": "src/detections/check-table-create-filled-values.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "create", "filled"],
+      "description": "Checks table.create with fill values."
+    },
+    {
+      "file": "src/detections/check-table-create-filled.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "create", "filled"],
+      "description": "Checks table.create with fill values."
+    },
+    {
+      "file": "src/detections/check-table-create.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "create"],
+      "description": "Checks table.create size and default fill behavior."
+    },
+    {
+      "file": "src/detections/check-table-find-missing-nil.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "find", "missing", "nil"],
+      "description": "Checks table.find with missing values."
+    },
+    {
+      "file": "src/detections/check-table-find-missing.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "find", "missing"],
+      "description": "Checks table.find with missing values."
+    },
+    {
+      "file": "src/detections/check-table-find.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "find"],
+      "description": "Checks table.find hit, miss, and start-index behavior."
+    },
+    {
+      "file": "src/detections/check-table-getn-empty-zero.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "getn", "empty", "zero"],
+      "description": "Checks table.getn on empty tables."
+    },
+    {
+      "file": "src/detections/check-table-getn-empty.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "getn", "empty"],
+      "description": "Checks table.getn on empty tables."
+    },
+    {
+      "file": "src/detections/check-table-getn.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "getn"],
+      "description": "Checks table.getn length behavior."
+    },
+    {
+      "file": "src/detections/check-table-insert-boundaries-start.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "insert", "boundaries", "start"],
+      "description": "Checks table.insert at start."
+    },
+    {
+      "file": "src/detections/check-table-insert-boundaries.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "insert", "boundaries"],
+      "description": "Checks table.insert at boundaries."
+    },
+    {
+      "file": "src/detections/check-table-keys-mixed-types-distinct.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "keys", "types", "distinct"],
+      "description": "Checks mixed table key types."
+    },
+    {
+      "file": "src/detections/check-table-keys-mixed-types.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "keys", "types"],
+      "description": "Checks mixed table key types."
+    },
+    {
+      "file": "src/detections/check-table-keys-mixed.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "keys"],
+      "description": "Checks mixed table key types."
+    },
+    {
+      "file": "src/detections/check-table-keys.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "keys"],
+      "description": "Checks table key behavior."
+    },
+    {
+      "file": "src/detections/check-table-move-boundaries-single.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "move", "boundaries"],
+      "description": "Checks table.move with single element."
+    },
+    {
+      "file": "src/detections/check-table-move-boundaries.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "move", "boundaries"],
+      "description": "Checks table.move boundary indices."
+    },
+    {
+      "file": "src/detections/check-table-move-empty-range-source.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "move", "empty", "range"],
+      "description": "Checks table.move with empty source range."
+    },
+    {
+      "file": "src/detections/check-table-move-empty-range.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "move", "empty", "range"],
+      "description": "Checks table.move with empty source range."
+    },
+    {
+      "file": "src/detections/check-table-move-empty.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "move", "empty"],
+      "description": "Checks table.move with empty ranges."
+    },
+    {
+      "file": "src/detections/check-table-move-overlap.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "move", "overlap"],
+      "description": "Checks table.move with overlapping ranges."
+    },
+    {
+      "file": "src/detections/check-table-move-self.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "move", "self"],
+      "description": "Checks table.move from a table to itself."
+    },
+    {
+      "file": "src/detections/check-table-nan-index.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "nan", "index"],
+      "description": "Checks NaN table index rejection."
+    },
+    {
+      "file": "src/detections/check-table-nan-key-read-nil-result.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "nan", "key", "read"],
+      "description": "Checks reading NaN keys returns nil."
+    },
+    {
+      "file": "src/detections/check-table-nan-key-read-nil.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "nan", "key", "read"],
+      "description": "Checks reading NaN keys returns nil."
+    },
+    {
+      "file": "src/detections/check-table-nan-key-read.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "nan", "key", "read"],
+      "description": "Checks reading a NaN key from a table."
+    },
+    {
+      "file": "src/detections/check-table-nil-index.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "tables", "nil", "index"],
+      "description": "Checks nil table index rejection."
+    },
+    {
+      "file": "src/detections/check-table-pack-nilu.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "pack", "nilu"],
+      "description": "Checks table.pack with nil values."
+    },
+    {
+      "file": "src/detections/check-table-pack-unpack-roundtrip-nil-values.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "pack", "unpack", "roundtrip"],
+      "description": "Checks table.pack/unpack roundtrip with nils."
+    },
+    {
+      "file": "src/detections/check-table-pack-unpack-roundtrip-nil.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "pack", "unpack", "roundtrip"],
+      "description": "Checks table.pack/unpack roundtrip with nils."
+    },
+    {
+      "file": "src/detections/check-table-pack-unpack-roundtrip.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "pack", "unpack", "roundtrip"],
+      "description": "Checks table.pack/unpack round trips."
+    },
+    {
+      "file": "src/detections/check-table-remove-boundaries-end.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "remove", "boundaries", "end"],
+      "description": "Checks table.remove at end."
+    },
+    {
+      "file": "src/detections/check-table-remove-boundaries.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "remove", "boundaries"],
+      "description": "Checks table.remove at boundaries."
+    },
+    {
+      "file": "src/detections/check-table-remove.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "remove"],
+      "description": "Checks table.remove positional and tail behavior."
+    },
+    {
+      "file": "src/detections/check-table-sort-empty-table.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "sort", "empty"],
+      "description": "Checks table.sort on empty tables."
+    },
+    {
+      "file": "src/detections/check-table-sort-empty.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "sort", "empty"],
+      "description": "Checks table.sort on empty tables."
+    },
+    {
+      "file": "src/detections/check-table-sort-single-element.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "sort", "element"],
+      "description": "Checks table.sort on single-element tables."
+    },
+    {
+      "file": "src/detections/check-table-sort-single.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "sort"],
+      "description": "Checks table.sort on single-element tables."
+    },
+    {
+      "file": "src/detections/check-table-sort-stable.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "sort", "stable"],
+      "description": "Checks table.sort with equal elements."
+    },
+    {
+      "file": "src/detections/check-table-sort.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "tables", "sort"],
+      "description": "Checks table.sort ordering behavior."
+    },
+    {
+      "file": "src/detections/check-tailcall-behavior.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "functions"],
+      "description": "Checks deep recursion without stack overflow."
+    },
+    {
+      "file": "src/detections/check-tailcall-depth-medium-recursion.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "functions", "depth", "medium", "recursion"],
+      "description": "Checks medium-depth recursion."
+    },
+    {
+      "file": "src/detections/check-tailcall-depth-medium.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "functions", "depth", "medium"],
+      "description": "Checks medium-depth recursion."
+    },
+    {
+      "file": "src/detections/check-tailcall-depth.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "functions", "depth"],
+      "description": "Checks deep recursion limits."
+    },
+    {
+      "file": "src/detections/check-tonumber-base-invalid-string.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "conversions", "base", "invalid", "string"],
+      "description": "Checks tonumber with invalid bases."
+    },
+    {
+      "file": "src/detections/check-tonumber-base-invalid.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "conversions", "base", "invalid"],
+      "description": "Checks tonumber with invalid bases."
+    },
+    {
+      "file": "src/detections/check-tonumber-base.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "conversions", "base"],
+      "description": "Checks tonumber with explicit bases."
+    },
+    {
+      "file": "src/detections/check-tonumber-coercion.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "conversions", "coercion"],
+      "description": "Checks tonumber coercion behavior."
+    },
+    {
+      "file": "src/detections/check-tostring-numbers.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "conversions", "numbers"],
+      "description": "Checks tostring behavior for numbers and other values."
+    },
+    {
+      "file": "src/detections/check-tostring-table-address-format.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "conversions", "table", "address", "format"],
+      "description": "Checks tostring on tables includes address."
+    },
+    {
+      "file": "src/detections/check-tostring-table-address.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "conversions", "table", "address"],
+      "description": "Checks tostring on tables includes address."
+    },
+    {
+      "file": "src/detections/check-tostring-table.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "conversions", "table"],
+      "description": "Checks tostring on tables and functions."
+    },
+    {
+      "file": "src/detections/check-type-errors-thread-creation.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "types", "errors", "creation"],
+      "description": "Checks type on threads."
+    },
+    {
+      "file": "src/detections/check-type-errors-thread.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "types", "errors"],
+      "description": "Checks type on threads."
+    },
+    {
+      "file": "src/detections/check-type-errors.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "types", "errors"],
+      "description": "Checks type() on unusual values."
+    },
+    {
+      "file": "src/detections/check-type-typeof.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "types", "typeof"],
+      "description": "Checks type and typeof distinctions."
+    },
+    {
+      "file": "src/detections/check-typeof-guard.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "types", "guard"],
+      "description": "Checks typeof on builtin values."
+    },
+    {
+      "file": "src/detections/check-typeof-table.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "types", "table"],
+      "description": "Checks typeof on tables versus type."
+    },
+    {
+      "file": "src/detections/check-unpack-alias.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "varargs", "alias"],
+      "description": "Checks that unpack and table.unpack are distinct functions."
+    },
+    {
+      "file": "src/detections/check-unpack-range.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "varargs", "range"],
+      "description": "Checks table.unpack with explicit range arguments."
+    },
+    {
+      "file": "src/detections/check-utf8-char-invalid-negative-code.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "char", "invalid", "negative"],
+      "description": "Checks utf8.char with negative codepoints."
+    },
+    {
+      "file": "src/detections/check-utf8-char-invalid-negative.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "char", "invalid", "negative"],
+      "description": "Checks utf8.char with negative codepoints."
+    },
+    {
+      "file": "src/detections/check-utf8-char-invalid.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "char", "invalid"],
+      "description": "Checks utf8.char invalid codepoint behavior."
+    },
+    {
+      "file": "src/detections/check-utf8-charpattern-match-single.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "utf8", "charpattern", "match"],
+      "description": "Checks utf8.charpattern matching single characters."
+    },
+    {
+      "file": "src/detections/check-utf8-charpattern-match.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "utf8", "charpattern", "match"],
+      "description": "Checks utf8.charpattern matching."
+    },
+    {
+      "file": "src/detections/check-utf8-charpattern.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "utf8", "charpattern"],
+      "description": "Checks the utf8.charpattern constant."
+    },
+    {
+      "file": "src/detections/check-utf8-codes-empty-string.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "codes", "empty", "string"],
+      "description": "Checks utf8.codes on empty strings."
+    },
+    {
+      "file": "src/detections/check-utf8-codes-empty.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "codes", "empty"],
+      "description": "Checks utf8.codes on empty strings."
+    },
+    {
+      "file": "src/detections/check-utf8-codes.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "utf8", "codes"],
+      "description": "Checks utf8.codes iteration behavior."
+    },
+    {
+      "file": "src/detections/check-utf8-encode-empty-input.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "encode", "empty", "input"],
+      "description": "Checks utf8.char with empty input."
+    },
+    {
+      "file": "src/detections/check-utf8-encode-empty.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "encode", "empty"],
+      "description": "Checks utf8.char with empty input."
+    },
+    {
+      "file": "src/detections/check-utf8-encode.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "encode"],
+      "description": "Checks utf8.char and utf8.codepoint behavior."
+    },
+    {
+      "file": "src/detections/check-utf8-len-bounds.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "len", "bounds"],
+      "description": "Checks utf8.len position validation."
+    },
+    {
+      "file": "src/detections/check-utf8-len-invalid.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "len", "invalid"],
+      "description": "Checks utf8.len with invalid sequences."
+    },
+    {
+      "file": "src/detections/check-utf8-len-mixed-invalid.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "len", "invalid"],
+      "description": "Checks utf8.len with mixed invalid sequences."
+    },
+    {
+      "file": "src/detections/check-utf8-len-mixed.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "len"],
+      "description": "Checks utf8.len with mixed valid and invalid sequences."
+    },
+    {
+      "file": "src/detections/check-utf8-len-unicode-empty-string.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "len", "unicode", "empty"],
+      "description": "Checks utf8.len on empty strings."
+    },
+    {
+      "file": "src/detections/check-utf8-len-unicode-empty.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "len", "unicode", "empty"],
+      "description": "Checks utf8.len on empty strings."
+    },
+    {
+      "file": "src/detections/check-utf8-len-unicode.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "len", "unicode"],
+      "description": "Checks utf8.len with multibyte characters."
+    },
+    {
+      "file": "src/detections/check-utf8-offsets-zero-position.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "offsets", "zero", "position"],
+      "description": "Checks utf8.len with zero offsets."
+    },
+    {
+      "file": "src/detections/check-utf8-offsets-zero.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "offsets", "zero"],
+      "description": "Checks utf8.len with zero offsets."
+    },
+    {
+      "file": "src/detections/check-utf8-offsets.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "utf8", "offsets"],
+      "description": "Checks utf8.len with explicit offsets."
+    },
+    {
+      "file": "src/detections/check-vararg-table-pack-empty-args.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "varargs", "table", "pack", "empty"],
+      "description": "Checks table.pack with no varargs."
+    },
+    {
+      "file": "src/detections/check-vararg-table-pack-empty.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "varargs", "table", "pack", "empty"],
+      "description": "Checks table.pack with no varargs."
+    },
+    {
+      "file": "src/detections/check-vararg-table-pack.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "varargs", "table", "pack"],
+      "description": "Checks ... behavior inside table.pack."
+    },
+    {
+      "file": "src/detections/check-varargs-forwarding.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "varargs", "forwarding"],
+      "description": "Checks vararg forwarding through helper functions."
+    },
+    {
+      "file": "src/detections/check-varargs-select.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "varargs", "select"],
+      "description": "Checks select over forwarded varargs."
+    },
+    {
+      "file": "src/detections/check-weak-table-values.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "gc", "table"],
+      "description": "Checks weak value behavior."
+    },
+    {
+      "file": "src/detections/check-weak-table.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "gc", "table"],
+      "description": "Checks weak table key behavior."
+    },
+    {
+      "file": "src/detections/check-while-break.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "control-flow", "break"],
+      "description": "Checks while loop and break behavior."
+    },
+    {
+      "file": "src/detections/check-while-false-condition-loop.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "control-flow", "false", "condition", "loop"],
+      "description": "Checks while loops with false conditions."
+    },
+    {
+      "file": "src/detections/check-while-false-condition.luau",
+      "category": "detections",
+      "difficulty": "easy",
+      "tags": ["detection", "runtime", "control-flow", "false", "condition"],
+      "description": "Checks while loops with false conditions."
+    },
+    {
+      "file": "src/detections/check-while-false.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "control-flow", "false"],
+      "description": "Checks while loops that never execute."
+    },
+    {
+      "file": "src/detections/check-xpcall-handler-args-error.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "xpcall", "handler", "args", "error"],
+      "description": "Checks xpcall handler receives error argument."
+    },
+    {
+      "file": "src/detections/check-xpcall-handler-args.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "xpcall", "handler", "args"],
+      "description": "Checks xpcall handler argument passing."
+    },
+    {
+      "file": "src/detections/check-xpcall-handler-return-value.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "xpcall", "handler", "return"],
+      "description": "Checks xpcall handler return values."
+    },
+    {
+      "file": "src/detections/check-xpcall-handler-return.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "xpcall", "handler", "return"],
+      "description": "Checks xpcall handler return values."
+    },
+    {
+      "file": "src/detections/check-xpcall-handler.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "xpcall", "handler"],
+      "description": "Checks xpcall handler invocation and stack state."
+    },
+    {
+      "file": "src/detections/check-xpcall-message-table.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "xpcall", "message", "table"],
+      "description": "Checks xpcall with message tables."
+    },
+    {
+      "file": "src/detections/check-xpcall-nested-handler-skip.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "xpcall", "nested", "handler", "skip"],
+      "description": "Checks nested xpcall where outer handler is skipped."
+    },
+    {
+      "file": "src/detections/check-xpcall-nested-handler.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "xpcall", "nested", "handler"],
+      "description": "Checks nested xpcall handler behavior."
+    },
+    {
+      "file": "src/detections/check-xpcall-nested.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "xpcall", "nested"],
+      "description": "Checks nested xpcall behavior."
+    },
+    {
+      "file": "src/detections/check-xpcall-stack-depth-traceback.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "xpcall", "stack", "depth", "traceback"],
+      "description": "Checks xpcall stack depth behavior."
+    },
+    {
+      "file": "src/detections/check-xpcall-stack-depth.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "xpcall", "stack", "depth"],
+      "description": "Checks xpcall stack depth behavior."
+    },
+    {
+      "file": "src/detections/check-xpcall-stack.luau",
+      "category": "detections",
+      "difficulty": "medium",
+      "tags": ["detection", "runtime", "xpcall", "stack"],
+      "description": "Checks xpcall handler receives the error at the right level."
     },
     {
       "file": "src/decompiler/opaque-predicate-guards.luau",
