@@ -17,6 +17,20 @@ Thanks for helping grow the suite!
    python tests/validate_syntax.py
    python tests/validate_metadata.py
    ```
+
+## Difficulty guide
+
+Difficulty measures how hard a case is for a parser or decompiler to handle
+correctly, not how hard it is to run.
+
+- `trivial` — one tiny construct with no edge cases.
+- `easy` — a short, focused single-feature case.
+- `medium` — several edge cases, or error, limit, coroutine, or metatable behavior.
+- `hard` — deep semantic interactions or a large real-world script.
+- `pathological` — intentionally extreme size or deliberately adversarial input.
+
+Rate each case on its own; a category name is not a difficulty.
+
 ## Style
 
 - Keep valid cases self-contained and runnable.

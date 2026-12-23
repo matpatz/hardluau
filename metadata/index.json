@@ -340,7 +340,7 @@
     {
       "file": "src/roblox/Vex.luau",
       "category": "roblox",
-      "difficulty": "medium",
+      "difficulty": "hard",
       "tags": ["roblox", "executor", "security"],
       "description": "Game explorer that sweeps risky engine services, commonly used for executor detection and cleanup."
     },
@@ -354,7 +354,7 @@
     {
       "file": "src/roblox/AniPhobia-script.luau",
       "category": "roblox",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["roblox", "game", "automation", "ui"],
       "description": "AniPhobia script with item and POI teleports, ESP visuals, and misc toggles behind a LinoriaLib UI."
     },
@@ -907,21 +907,21 @@
     {
       "file": "src/detections/check-coroutine-create-invalid-type.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "coroutine", "create", "invalid", "type"],
       "description": "Checks coroutine.create with invalid types."
     },
     {
       "file": "src/detections/check-coroutine-create-invalid.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "coroutine", "create", "invalid"],
       "description": "Checks coroutine.create with invalid arguments."
     },
     {
       "file": "src/detections/check-coroutine-double-resume-dead-thread.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "coroutine", "double", "resume", "dead"],
       "description": "Checks resuming a dead coroutine."
     },
@@ -963,14 +963,14 @@
     {
       "file": "src/detections/check-coroutine-running-main-thread.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "coroutine", "running"],
       "description": "Checks coroutine.running on the main thread."
     },
     {
       "file": "src/detections/check-coroutine-running-main.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "coroutine", "running"],
       "description": "Checks coroutine.running on the main thread."
     },
@@ -984,21 +984,21 @@
     {
       "file": "src/detections/check-coroutine-status-dead-coroutine.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "coroutine", "status", "dead"],
       "description": "Checks coroutine.status on dead coroutines."
     },
     {
       "file": "src/detections/check-coroutine-status-dead.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "coroutine", "status", "dead"],
       "description": "Checks coroutine.status on dead coroutines."
     },
     {
       "file": "src/detections/check-coroutine-status-normal-suspended.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "coroutine", "status", "normal", "suspended"],
       "description": "Checks coroutine.status on suspended coroutines."
     },
@@ -1012,7 +1012,7 @@
     {
       "file": "src/detections/check-coroutine-status-running.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "coroutine", "status", "running"],
       "description": "Checks coroutine.status on the running coroutine."
     },
@@ -1026,7 +1026,7 @@
     {
       "file": "src/detections/check-coroutine-wrap-single-yield.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "coroutine", "wrap", "yield"],
       "description": "Checks coroutine.wrap with single yield."
     },
@@ -1124,7 +1124,7 @@
     {
       "file": "src/detections/check-error-level-string-message.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "errors", "level", "string", "message"],
       "description": "Checks error with string messages."
     },
@@ -1138,28 +1138,28 @@
     {
       "file": "src/detections/check-error-level-table-message.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "errors", "level", "table", "message"],
       "description": "Checks error with table messages."
     },
     {
       "file": "src/detections/check-error-level-table.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "errors", "level", "table"],
       "description": "Checks error with table messages."
     },
     {
       "file": "src/detections/check-error-level-zero-message.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "errors", "level", "zero", "message"],
       "description": "Checks error with level 0."
     },
     {
       "file": "src/detections/check-error-level-zero.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "errors", "level", "zero"],
       "description": "Checks error with level 0."
     },
@@ -1201,14 +1201,14 @@
     {
       "file": "src/detections/check-float-comparisons-precision-sum.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "numbers", "comparisons", "precision", "sum"],
       "description": "Checks float comparison precision."
     },
     {
       "file": "src/detections/check-float-comparisons-precision.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "numbers", "comparisons", "precision"],
       "description": "Checks float comparison precision."
     },
@@ -1222,7 +1222,7 @@
     {
       "file": "src/detections/check-float-precision.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "numbers", "precision"],
       "description": "Checks float precision edge behavior."
     },
@@ -1390,42 +1390,42 @@
     {
       "file": "src/detections/check-integer-overflow-wrap.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "numbers", "overflow", "wrap"],
       "description": "Checks integer boundary promotion to floats."
     },
     {
       "file": "src/detections/check-integer-overflow.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "numbers", "overflow"],
       "description": "Checks integer boundary behavior."
     },
     {
       "file": "src/detections/check-interpolated-strings.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings"],
       "description": "Checks interpolated string behavior."
     },
     {
       "file": "src/detections/check-interpolated-types-boolean-values.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "types", "boolean"],
       "description": "Checks interpolated boolean values."
     },
     {
       "file": "src/detections/check-interpolated-types-boolean.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "types", "boolean"],
       "description": "Checks interpolated boolean values."
     },
     {
       "file": "src/detections/check-interpolated-types.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "types"],
       "description": "Checks interpolated string type coercion."
     },
@@ -1915,7 +1915,7 @@
     {
       "file": "src/detections/check-pcall-error-nested-shape.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "pcall", "error", "nested", "shape"],
       "description": "Checks nested pcall error shape."
     },
@@ -1929,35 +1929,35 @@
     {
       "file": "src/detections/check-pcall-error-obj-fields-access.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "pcall", "error", "obj", "fields"],
       "description": "Checks pcall with error object fields."
     },
     {
       "file": "src/detections/check-pcall-error-obj-fields.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "pcall", "error", "obj", "fields"],
       "description": "Checks pcall with error object fields."
     },
     {
       "file": "src/detections/check-pcall-error-obj.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "pcall", "error", "obj"],
       "description": "Checks pcall with error objects."
     },
     {
       "file": "src/detections/check-pcall-error-string-simple.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "pcall", "error", "string"],
       "description": "Checks pcall with simple string errors."
     },
     {
       "file": "src/detections/check-pcall-error-string.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "pcall", "error", "string"],
       "description": "Checks pcall with string errors."
     },
@@ -2349,21 +2349,21 @@
     {
       "file": "src/detections/check-string-find-anchors.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "find", "anchors"],
       "description": "Checks string.find with anchored patterns."
     },
     {
       "file": "src/detections/check-string-find-captures-empty-pattern.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "find", "captures", "empty"],
       "description": "Checks string.find with empty captures."
     },
     {
       "file": "src/detections/check-string-find-captures-empty.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "find", "captures", "empty"],
       "description": "Checks string.find with empty captures."
     },
@@ -2377,21 +2377,21 @@
     {
       "file": "src/detections/check-string-find-empty-pattern-position.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "find", "empty", "pattern"],
       "description": "Checks string.find with empty patterns."
     },
     {
       "file": "src/detections/check-string-find-empty-pattern.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "find", "empty", "pattern"],
       "description": "Checks string.find with empty patterns."
     },
     {
       "file": "src/detections/check-string-find-empty.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "find", "empty"],
       "description": "Checks string.find with empty patterns."
     },
@@ -2412,56 +2412,56 @@
     {
       "file": "src/detections/check-string-format-escape-percent.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "format", "escape", "percent"],
       "description": "Checks string.format percent escaping."
     },
     {
       "file": "src/detections/check-string-format-escape.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "format", "escape"],
       "description": "Checks string.format percent escaping."
     },
     {
       "file": "src/detections/check-string-format-invalid.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "format", "invalid"],
       "description": "Checks string.format invalid specifier behavior."
     },
     {
       "file": "src/detections/check-string-format-precision-decimal.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "format", "precision", "decimal"],
       "description": "Checks string.format decimal precision."
     },
     {
       "file": "src/detections/check-string-format-precision.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "format", "precision"],
       "description": "Checks string.format precision behavior."
     },
     {
       "file": "src/detections/check-string-format-width-zero-padding.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "format", "width", "zero"],
       "description": "Checks string.format with zero width."
     },
     {
       "file": "src/detections/check-string-format-width-zero.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "format", "width", "zero"],
       "description": "Checks string.format with zero width."
     },
     {
       "file": "src/detections/check-string-format-width.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "format", "width"],
       "description": "Checks string.format width and padding."
     },
@@ -2482,14 +2482,14 @@
     {
       "file": "src/detections/check-string-gsub-capture-reference-swap.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "gsub", "capture", "reference"],
       "description": "Checks string.gsub capture references."
     },
     {
       "file": "src/detections/check-string-gsub-capture-reference.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "gsub", "capture", "reference"],
       "description": "Checks string.gsub capture references."
     },
@@ -2510,21 +2510,21 @@
     {
       "file": "src/detections/check-string-gsub-empty-pattern-replace.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "gsub", "empty", "pattern"],
       "description": "Checks string.gsub with empty patterns."
     },
     {
       "file": "src/detections/check-string-gsub-empty-pattern.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "gsub", "empty", "pattern"],
       "description": "Checks string.gsub with empty patterns."
     },
     {
       "file": "src/detections/check-string-gsub-empty.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "gsub", "empty"],
       "description": "Checks string.gsub with empty patterns."
     },
@@ -2587,21 +2587,21 @@
     {
       "file": "src/detections/check-string-match-anchors.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "match", "anchors"],
       "description": "Checks string.match anchored patterns."
     },
     {
       "file": "src/detections/check-string-match-empty-pattern.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "match", "empty", "pattern"],
       "description": "Checks string.match with empty patterns."
     },
     {
       "file": "src/detections/check-string-match-empty.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "match", "empty"],
       "description": "Checks string.match with empty patterns."
     },
@@ -2615,35 +2615,35 @@
     {
       "file": "src/detections/check-string-pattern-balances.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "pattern", "balances"],
       "description": "Checks Lua pattern balanced matches."
     },
     {
       "file": "src/detections/check-string-pattern-classes-empty-string.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "pattern", "classes", "empty"],
       "description": "Checks string pattern classes on empty strings."
     },
     {
       "file": "src/detections/check-string-pattern-classes-empty.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "pattern", "classes", "empty"],
       "description": "Checks string pattern classes on empty strings."
     },
     {
       "file": "src/detections/check-string-pattern-classes.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "pattern", "classes"],
       "description": "Checks Lua pattern character classes."
     },
     {
       "file": "src/detections/check-string-pattern-quantifiers.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "pattern", "quantifiers"],
       "description": "Checks Lua pattern quantifiers."
     },
@@ -2734,7 +2734,7 @@
     {
       "file": "src/detections/check-string-sub-boundaries.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "strings", "sub", "boundaries"],
       "description": "Checks string.sub boundary behavior."
     },
@@ -2923,49 +2923,49 @@
     {
       "file": "src/detections/check-table-move-boundaries-single.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "move", "boundaries"],
       "description": "Checks table.move with single element."
     },
     {
       "file": "src/detections/check-table-move-boundaries.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "move", "boundaries"],
       "description": "Checks table.move boundary indices."
     },
     {
       "file": "src/detections/check-table-move-empty-range-source.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "move", "empty", "range"],
       "description": "Checks table.move with empty source range."
     },
     {
       "file": "src/detections/check-table-move-empty-range.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "move", "empty", "range"],
       "description": "Checks table.move with empty source range."
     },
     {
       "file": "src/detections/check-table-move-empty.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "move", "empty"],
       "description": "Checks table.move with empty ranges."
     },
     {
       "file": "src/detections/check-table-move-overlap.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "move", "overlap"],
       "description": "Checks table.move with overlapping ranges."
     },
     {
       "file": "src/detections/check-table-move-self.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "move", "self"],
       "description": "Checks table.move from a table to itself."
     },
@@ -3014,14 +3014,14 @@
     {
       "file": "src/detections/check-table-pack-unpack-roundtrip-nil-values.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "pack", "unpack", "roundtrip"],
       "description": "Checks table.pack/unpack roundtrip with nils."
     },
     {
       "file": "src/detections/check-table-pack-unpack-roundtrip-nil.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "pack", "unpack", "roundtrip"],
       "description": "Checks table.pack/unpack roundtrip with nils."
     },
@@ -3035,56 +3035,56 @@
     {
       "file": "src/detections/check-table-remove-boundaries-end.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "remove", "boundaries", "end"],
       "description": "Checks table.remove at end."
     },
     {
       "file": "src/detections/check-table-remove-boundaries.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "remove", "boundaries"],
       "description": "Checks table.remove at boundaries."
     },
     {
       "file": "src/detections/check-table-remove.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "remove"],
       "description": "Checks table.remove positional and tail behavior."
     },
     {
       "file": "src/detections/check-table-sort-empty-table.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "sort", "empty"],
       "description": "Checks table.sort on empty tables."
     },
     {
       "file": "src/detections/check-table-sort-empty.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "sort", "empty"],
       "description": "Checks table.sort on empty tables."
     },
     {
       "file": "src/detections/check-table-sort-single-element.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "sort", "element"],
       "description": "Checks table.sort on single-element tables."
     },
     {
       "file": "src/detections/check-table-sort-single.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "sort"],
       "description": "Checks table.sort on single-element tables."
     },
     {
       "file": "src/detections/check-table-sort-stable.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "tables", "sort", "stable"],
       "description": "Checks table.sort with equal elements."
     },
@@ -3259,21 +3259,21 @@
     {
       "file": "src/detections/check-utf8-charpattern-match-single.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "utf8", "charpattern", "match"],
       "description": "Checks utf8.charpattern matching single characters."
     },
     {
       "file": "src/detections/check-utf8-charpattern-match.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "utf8", "charpattern", "match"],
       "description": "Checks utf8.charpattern matching."
     },
     {
       "file": "src/detections/check-utf8-charpattern.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "utf8", "charpattern"],
       "description": "Checks the utf8.charpattern constant."
     },
@@ -3469,7 +3469,7 @@
     {
       "file": "src/detections/check-xpcall-handler-args-error.luau",
       "category": "detections",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": ["detection", "runtime", "xpcall", "handler", "args", "error"],
       "description": "Checks xpcall handler receives error argument."
     },
@@ -3581,14 +3581,14 @@
     {
       "file": "src/decompiler/string-key-dispatch.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "strings", "dispatch", "metamethods"],
       "description": "Function dispatch through runtime-built string keys resolved via __index metamethod."
     },
     {
       "file": "src/decompiler/varadic-forwarding.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "varargs", "select", "pcall"],
       "description": "Varargs forwarded through select and pcall, then re-packed with dynamic count."
     },
@@ -3602,28 +3602,28 @@
     {
       "file": "src/decompiler/repeat-until-guard.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "repeat", "until", "metamethods"],
       "description": "Repeat-until loop with exit condition through __index metamethod."
     },
     {
       "file": "src/decompiler/pcall-error-shape.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "pcall", "error", "shapes"],
       "description": "pcall with error values of different shapes (string, table, nil)."
     },
     {
       "file": "src/decompiler/table-concat-boundary.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": ["decompiler", "table.concat", "boundaries", "types"],
       "description": "table.concat with mixed types and boundary conditions."
     },
     {
       "file": "src/decompiler/metamethod-arithmetic.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "metamethods", "arithmetic", "operators"],
       "description": "Arithmetic through __add/__sub/__mul metamethods on tables."
     },
@@ -3637,91 +3637,91 @@
     {
       "file": "src/decompiler/generic-for-in-nil.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": ["decompiler", "for-in", "iterators", "nil"],
       "description": "Generic for-loops over iterators returning nil mid-iteration."
     },
     {
       "file": "src/decompiler/multiple-assignment-swap.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "assignment", "swap", "truncation"],
       "description": "Multiple assignment with function calls, swap idiom, and truncation."
     },
     {
       "file": "src/decompiler/string-format-escapes.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": ["decompiler", "strings", "escapes", "format"],
       "description": "String escapes and format specifiers producing identical runtime strings."
     },
     {
       "file": "src/decompiler/bit-operations.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": ["decompiler", "bit32", "integer", "shifts"],
       "description": "Bitwise operations via bit32 including shifts crossing 32-bit boundary."
     },
     {
       "file": "src/decompiler/nested-table-keys.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": ["decompiler", "tables", "keys", "nested"],
       "description": "Tables with mixed key types and nested tables used as keys."
     },
     {
       "file": "src/decompiler/function-returns-multiple.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "functions", "returns", "varargs"],
       "description": "Functions returning variable numbers of values including zero and many."
     },
     {
       "file": "src/decompiler/coroutine-error-propagation.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "coroutine", "error", "resume"],
       "description": "Errors raised inside coroutines and propagated through resume."
     },
     {
       "file": "src/decompiler/string-pattern-captures.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "patterns", "captures", "gsub"],
       "description": "Lua patterns with multiple captures and gsub with function replacements."
     },
     {
       "file": "src/decompiler/numeric-edge-cases.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "numbers", "infinity", "nan"],
       "description": "Numeric edge cases: infinity, NaN, negative zero, and integer overflow."
     },
     {
       "file": "src/decompiler/table-remove-insert-order.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": ["decompiler", "table", "remove", "insert"],
       "description": "table.remove and table.insert at various positions including middle."
     },
     {
       "file": "src/decompiler/setmetatable-inheritance.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "metatable", "inheritance", "chain"],
       "description": "Metatable inheritance chains where __index points to another __index."
     },
     {
       "file": "src/decompiler/string-byte-operations.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": ["decompiler", "strings", "bytes", "boundaries"],
       "description": "String operations at byte boundaries: sub, len, byte, char."
     },
     {
       "file": "src/decompiler/recursive-fibonacci.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": ["decompiler", "recursion", "fibonacci", "mutual"],
       "description": "Recursive function with multiple base cases and mutual recursion."
     },
@@ -3735,84 +3735,84 @@
     {
       "file": "src/decompiler/error-handler-xpcall.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "xpcall", "handlers", "errors"],
       "description": "xpcall with traceback handlers and error objects of different types."
     },
     {
       "file": "src/decompiler/string-gsub-replacement.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "gsub", "replacement", "patterns"],
       "description": "string.gsub with function replacements, multiple patterns, and count limits."
     },
     {
       "file": "src/decompiler/table-sort-comparator.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "sort", "comparator", "unstable"],
       "description": "table.sort with custom comparators and edge cases."
     },
     {
       "file": "src/decompiler/math-library-edge-cases.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": ["decompiler", "math", "floor", "ceil", "fmod"],
       "description": "Math library functions with edge cases at boundaries."
     },
     {
       "file": "src/decompiler/coroutine-status-transitions.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "coroutine", "status", "transitions"],
       "description": "Coroutine status transitions: suspended, running, dead."
     },
     {
       "file": "src/decompiler/table-unpack-boundaries.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": ["decompiler", "table.unpack", "boundaries", "indices"],
       "description": "table.unpack with various start/end indices including out-of-bounds."
     },
     {
       "file": "src/decompiler/string-reverse-palindrome.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": ["decompiler", "strings", "reverse", "palindrome"],
       "description": "String reversal and palindrome detection with edge cases."
     },
     {
       "file": "src/decompiler/table-clone-deep-shallow.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "tables", "clone", "deep", "shallow"],
       "description": "Deep vs shallow table cloning with reference copying behavior."
     },
     {
       "file": "src/decompiler/string-split-join.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": ["decompiler", "strings", "split", "join"],
       "description": "String splitting and joining with various separators and edge cases."
     },
     {
       "file": "src/decompiler/checksum-accumulator.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "upvalues", "checksum", "dispatch"],
       "description": "Upvalue counter mutated through type-dispatched helper function."
     },
     {
       "file": "src/decompiler/manual-loop-guard.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": ["decompiler", "loops", "guards", "break"],
       "description": "Repeat loop with manual counter and explicit break, plus until false exit."
     },
     {
       "file": "src/decompiler/local-function-shadow.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "locals", "shadowing", "types"],
       "description": "Local binding reassigned from number to function then called."
     },
@@ -3826,14 +3826,14 @@
     {
       "file": "src/decompiler/constant-truthiness.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "truthiness", "constants", "folding"],
       "description": "Constructs that are always truthy or falsy: repeat until {}, if {}, ({})[1]."
     },
     {
       "file": "src/decompiler/partial-self-assignment.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "assignment", "truncation", "no-op"],
       "description": "Partial multiple assignment and self-assignment with truncation."
     },
@@ -3847,63 +3847,63 @@
     {
       "file": "src/decompiler/dead-closure-block.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": ["decompiler", "closures", "dead-code", "scoping"],
       "description": "Do-end block containing a local and a closure that is never called."
     },
     {
       "file": "src/decompiler/const-binding-immutability.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "const", "immutability", "bindings"],
       "description": "const bindings prevent reassignment but allow mutation of the value."
     },
     {
       "file": "src/decompiler/if-expression-truthiness.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "if-expression", "truthiness", "ternary"],
       "description": "if-then-else expressions with falsy values in the then-branch."
     },
     {
       "file": "src/decompiler/continue-statement-context.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "continue", "context-sensitive", "loops"],
       "description": "continue as a context-sensitive keyword in loops."
     },
     {
       "file": "src/decompiler/table-freeze-immutability.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "table.freeze", "immutability", "readonly"],
       "description": "table.freeze makes tables read-only with error-on-mutation."
     },
     {
       "file": "src/decompiler/floor-division-operator.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": ["decompiler", "floor-division", "operator", "integers"],
       "description": "Floor division operator // and its compound assignment //= ."
     },
     {
       "file": "src/decompiler/coroutine-close-cancellation.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "coroutine.close", "cancellation", "dead"],
       "description": "coroutine.close cancels a suspended coroutine and transitions to dead."
     },
     {
       "file": "src/decompiler/typed-variadic-annotation.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "variadic", "type-annotation", "select"],
       "description": "Typed variadic parameters (...: T) with type annotations."
     },
     {
       "file": "src/decompiler/attribute-function-metadata.luau",
       "category": "decompiler",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "tags": ["decompiler", "attributes", "native", "deprecated"],
       "description": "Function attributes (@native, @deprecated) and their metadata."
     }
